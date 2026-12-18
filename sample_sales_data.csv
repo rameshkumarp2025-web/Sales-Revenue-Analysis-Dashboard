@@ -1,0 +1,1201 @@
+Order_ID,Order_Date,Product,Category,Region,Sales_Channel,Sales_Rep,Quantity,Unit_Price,Discount,Revenue,Cost,Profit
+ORD-00001,2025-02-02,Table Lamp,Furniture,Central,Distributor,Ishaan,4,2782.18,0.1,10015.85,5769.51,4246.34
+ORD-00002,2025-07-02,Water Bottle,Home & Kitchen,West,Online,Meera,7,3716.15,0.0,26013.05,18945.03,7068.02
+ORD-00003,2025-03-02,Table Lamp,Furniture,Central,Distributor,Kavin,1,14276.84,0.0,14276.84,7513.71,6763.13
+ORD-00004,2025-12-03,Cookware Set,Home & Kitchen,South,Retail Store,Kavin,4,1062.01,0.05,4035.64,2328.24,1707.4
+ORD-00005,2025-12-10,Water Bottle,Home & Kitchen,West,Retail Store,Aarav,6,2671.74,0.0,16030.44,10976.82,5053.62
+ORD-00006,2025-10-31,Wireless Headphones,Electronics,West,Online,Aarav,7,8246.33,0.1,51951.88,30128.57,21823.31
+ORD-00007,2025-06-10,Bookshelf,Furniture,East,Retail Store,Ishaan,7,11863.27,0.0,83042.89,40628.35,42414.54
+ORD-00008,2025-12-25,Office Chair,Furniture,Central,Retail Store,Kavin,8,2179.49,0.1,15692.33,11282.95,4409.38
+ORD-00009,2025-12-30,Bookshelf,Furniture,Central,Distributor,Meera,4,1581.56,0.05,6009.93,3342.67,2667.26
+ORD-00010,2025-12-09,Cotton Shirt,Clothing,East,Retail Store,Nila,4,2947.19,0.0,11788.76,6075.95,5712.81
+ORD-00011,2025-05-14,Backpack,Clothing,South,Retail Store,Nila,4,3310.94,0.0,13243.76,6739.98,6503.78
+ORD-00012,2025-02-16,Smart Watch,Electronics,South,Online,Meera,6,7287.26,0.1,39351.2,26655.1,12696.1
+ORD-00013,2025-02-21,Running Shoes,Clothing,North,Online,Meera,6,2374.76,0.0,14248.56,7281.31,6967.25
+ORD-00014,2025-10-17,Mixer Grinder,Home & Kitchen,East,Online,Aarav,8,6241.0,0.05,47431.6,35689.56,11742.04
+ORD-00015,2025-04-11,Study Desk,Furniture,Central,Online,Aarav,4,9154.62,0.05,34787.56,22398.55,12389.01
+ORD-00016,2025-05-13,Storage Box,Home & Kitchen,North,Distributor,Kavin,5,2007.71,0.1,9034.69,7007.9,2026.79
+ORD-00017,2025-04-28,Mixer Grinder,Home & Kitchen,South,Online,Nila,8,5436.19,0.15,36966.09,25012.64,11953.45
+ORD-00018,2025-08-20,Study Desk,Furniture,South,Online,Kavin,8,3965.41,0.2,25378.62,23713.25,1665.37
+ORD-00019,2025-11-05,Storage Box,Home & Kitchen,East,Retail Store,Diya,1,2585.36,0.0,2585.36,1820.19,765.17
+ORD-00020,2025-01-02,USB-C Hub,Electronics,North,Online,Diya,1,10108.46,0.15,8592.19,5447.76,3144.43
+ORD-00021,2025-12-31,Storage Box,Home & Kitchen,East,Online,Meera,4,1073.89,0.1,3866.0,2218.87,1647.13
+ORD-00022,2025-12-05,Running Shoes,Clothing,North,Online,Ishaan,4,3403.73,0.0,13614.92,10323.77,3291.15
+ORD-00023,2025-12-22,Study Desk,Furniture,West,Distributor,Aarav,5,6012.3,0.1,27055.35,20146.99,6908.36
+ORD-00024,2025-09-22,Office Chair,Furniture,Central,Retail Store,Aarav,1,16874.79,0.1,15187.31,8190.2,6997.11
+ORD-00025,2025-04-16,Storage Box,Home & Kitchen,South,Distributor,Ishaan,4,4019.42,0.05,15273.8,9522.09,5751.71
+ORD-00026,2025-02-11,Cookware Set,Home & Kitchen,East,Retail Store,Meera,3,5353.55,0.0,16060.65,8029.81,8030.84
+ORD-00027,2025-05-11,Mixer Grinder,Home & Kitchen,South,Retail Store,Aarav,3,2029.5,0.0,6088.5,3133.43,2955.07
+ORD-00028,2025-09-16,Wireless Headphones,Electronics,North,Distributor,Nila,7,7420.81,0.05,49348.39,38569.74,10778.65
+ORD-00029,2025-07-15,Wireless Headphones,Electronics,South,Distributor,Aarav,8,3593.14,0.05,27307.86,18314.26,8993.6
+ORD-00030,2025-02-04,USB-C Hub,Electronics,Central,Retail Store,Meera,4,1910.07,0.15,6494.24,5453.96,1040.28
+ORD-00031,2025-08-13,USB-C Hub,Electronics,East,Online,Aarav,7,6559.3,0.1,41323.59,25709.65,15613.94
+ORD-00032,2025-06-08,Study Desk,Furniture,South,Distributor,Nila,5,7355.39,0.1,33099.26,20928.4,12170.86
+ORD-00033,2025-09-02,Table Lamp,Furniture,South,Online,Diya,7,15455.82,0.05,102781.2,72474.3,30306.9
+ORD-00034,2025-03-06,Bluetooth Speaker,Electronics,West,Retail Store,Nila,5,10440.05,0.1,46980.22,26379.29,20600.93
+ORD-00035,2025-09-22,Mixer Grinder,Home & Kitchen,Central,Online,Aarav,2,6162.67,0.0,12325.34,8098.03,4227.31
+ORD-00036,2025-07-09,Bluetooth Speaker,Electronics,East,Online,Meera,2,7211.22,0.1,12980.2,9052.19,3928.01
+ORD-00037,2025-02-20,USB-C Hub,Electronics,North,Distributor,Nila,7,1782.34,0.1,11228.74,7237.44,3991.3
+ORD-00038,2025-10-26,USB-C Hub,Electronics,South,Online,Kavin,7,4321.73,0.05,28739.5,17999.88,10739.62
+ORD-00039,2025-03-06,Cookware Set,Home & Kitchen,West,Online,Nila,3,4736.0,0.2,11366.4,7324.84,4041.56
+ORD-00040,2025-11-17,Bluetooth Speaker,Electronics,East,Online,Ishaan,4,8484.28,0.0,33937.12,20958.36,12978.76
+ORD-00041,2025-01-05,Water Bottle,Home & Kitchen,West,Retail Store,Nila,6,2024.43,0.15,10324.59,6218.15,4106.44
+ORD-00042,2025-01-09,Running Shoes,Clothing,North,Online,Nila,5,1311.48,0.1,5901.66,3537.46,2364.2
+ORD-00043,2025-04-16,Bluetooth Speaker,Electronics,North,Distributor,Kavin,1,1378.57,0.15,1171.78,685.38,486.4
+ORD-00044,2025-12-20,Backpack,Clothing,West,Retail Store,Meera,7,1147.48,0.05,7630.74,5651.22,1979.52
+ORD-00045,2025-02-01,USB-C Hub,Electronics,West,Online,Meera,7,2962.06,0.1,18660.98,10291.53,8369.45
+ORD-00046,2025-01-02,Mixer Grinder,Home & Kitchen,West,Online,Meera,4,6375.17,0.05,24225.65,18238.71,5986.94
+ORD-00047,2025-11-15,Bluetooth Speaker,Electronics,Central,Retail Store,Meera,2,4175.04,0.15,7097.57,4379.88,2717.69
+ORD-00048,2025-09-10,Study Desk,Furniture,North,Distributor,Ishaan,2,5871.67,0.1,10569.01,7872.6,2696.41
+ORD-00049,2025-02-26,Smart Watch,Electronics,East,Retail Store,Meera,8,4350.86,0.0,34806.88,22684.94,12121.94
+ORD-00050,2025-08-04,Running Shoes,Clothing,West,Distributor,Meera,5,2606.41,0.1,11728.84,7665.42,4063.42
+ORD-00051,2025-10-23,Cookware Set,Home & Kitchen,Central,Online,Aarav,2,2215.32,0.15,3766.04,2783.52,982.52
+ORD-00052,2025-01-21,Mixer Grinder,Home & Kitchen,North,Retail Store,Kavin,7,2211.83,0.1,13934.53,7499.95,6434.58
+ORD-00053,2025-09-15,Table Lamp,Furniture,North,Retail Store,Diya,6,3210.5,0.2,15410.4,13708.16,1702.24
+ORD-00054,2025-10-09,Running Shoes,Clothing,South,Retail Store,Nila,7,1178.04,0.0,8246.28,4368.65,3877.63
+ORD-00055,2025-12-02,Backpack,Clothing,Central,Online,Ishaan,2,2182.63,0.0,4365.26,3084.49,1280.77
+ORD-00056,2025-06-25,Smart Watch,Electronics,North,Distributor,Ishaan,3,10959.56,0.05,31234.75,21566.23,9668.52
+ORD-00057,2025-01-06,Wireless Headphones,Electronics,Central,Distributor,Meera,7,7940.99,0.0,55586.93,32795.32,22791.61
+ORD-00058,2025-11-18,Water Bottle,Home & Kitchen,East,Retail Store,Ishaan,3,5934.7,0.1,16023.69,13087.48,2936.21
+ORD-00059,2025-08-01,Study Desk,Furniture,North,Online,Aarav,5,16611.27,0.0,83056.35,44641.2,38415.15
+ORD-00060,2025-08-10,Table Lamp,Furniture,South,Distributor,Meera,4,1322.88,0.1,4762.37,4098.5,663.87
+ORD-00061,2025-11-17,Denim Jeans,Clothing,Central,Distributor,Ishaan,6,3584.42,0.0,21506.52,15048.63,6457.89
+ORD-00062,2025-08-26,Running Shoes,Clothing,Central,Online,Aarav,4,3381.76,0.0,13527.04,6995.66,6531.38
+ORD-00063,2025-07-05,Table Lamp,Furniture,Central,Retail Store,Kavin,8,17629.01,0.0,141032.08,91196.77,49835.31
+ORD-00064,2025-04-08,Storage Box,Home & Kitchen,North,Online,Nila,2,4470.66,0.1,8047.19,6367.26,1679.93
+ORD-00065,2025-09-28,Cookware Set,Home & Kitchen,North,Retail Store,Aarav,4,278.13,0.05,1056.89,760.06,296.83
+ORD-00066,2025-10-05,Water Bottle,Home & Kitchen,West,Retail Store,Ishaan,5,5583.4,0.0,27917.0,18344.15,9572.85
+ORD-00067,2025-02-11,Water Bottle,Home & Kitchen,North,Distributor,Ishaan,7,5296.45,0.2,29660.12,21092.37,8567.75
+ORD-00068,2025-07-14,Cotton Shirt,Clothing,Central,Online,Ishaan,2,1947.95,0.05,3701.11,2027.08,1674.03
+ORD-00069,2025-01-31,Wireless Headphones,Electronics,North,Retail Store,Meera,5,5876.74,0.2,23506.96,20732.81,2774.15
+ORD-00070,2025-12-24,Water Bottle,Home & Kitchen,South,Online,Diya,4,4889.49,0.1,17602.16,13221.8,4380.36
+ORD-00071,2025-11-08,Office Chair,Furniture,North,Distributor,Ishaan,2,5958.55,0.1,10725.39,7287.5,3437.89
+ORD-00072,2025-12-13,Backpack,Clothing,Central,Online,Nila,3,1077.75,0.0,3233.25,2185.28,1047.97
+ORD-00073,2025-10-12,Bookshelf,Furniture,North,Online,Meera,2,2930.45,0.0,5860.9,3613.45,2247.45
+ORD-00074,2025-10-16,Smart Watch,Electronics,North,Online,Ishaan,7,5106.45,0.0,35745.15,21384.1,14361.05
+ORD-00075,2025-02-25,Wireless Headphones,Electronics,Central,Retail Store,Nila,4,813.81,0.05,3092.48,2324.81,767.67
+ORD-00076,2025-07-13,Study Desk,Furniture,South,Retail Store,Ishaan,5,12678.74,0.15,53884.64,31352.67,22531.97
+ORD-00077,2025-11-12,Bluetooth Speaker,Electronics,North,Distributor,Meera,5,2347.9,0.0,11739.5,6024.58,5714.92
+ORD-00078,2025-06-23,Cotton Shirt,Clothing,East,Distributor,Nila,2,3884.15,0.0,7768.3,5530.11,2238.19
+ORD-00079,2025-04-17,Water Bottle,Home & Kitchen,East,Online,Meera,5,5332.25,0.0,26661.25,19189.81,7471.44
+ORD-00080,2025-04-19,Office Chair,Furniture,South,Distributor,Kavin,6,1701.22,0.0,10207.32,7120.17,3087.15
+ORD-00081,2025-04-21,Bluetooth Speaker,Electronics,Central,Online,Nila,1,7450.9,0.0,7450.9,4710.37,2740.53
+ORD-00082,2025-04-07,Wireless Headphones,Electronics,Central,Online,Diya,5,7347.95,0.05,34902.76,24488.43,10414.33
+ORD-00083,2025-09-21,Cotton Shirt,Clothing,South,Distributor,Diya,2,376.27,0.0,752.54,558.51,194.03
+ORD-00084,2025-08-15,Running Shoes,Clothing,South,Distributor,Meera,5,2681.14,0.2,10724.56,8120.93,2603.63
+ORD-00085,2025-12-11,Mixer Grinder,Home & Kitchen,East,Retail Store,Nila,3,2718.8,0.1,7340.76,4280.58,3060.18
+ORD-00086,2025-04-07,Wireless Headphones,Electronics,Central,Retail Store,Meera,8,11020.93,0.15,74942.32,52346.4,22595.92
+ORD-00087,2025-02-02,Running Shoes,Clothing,West,Online,Diya,5,4096.69,0.1,18435.1,10445.71,7989.39
+ORD-00088,2025-06-07,Bluetooth Speaker,Electronics,Central,Retail Store,Meera,2,5024.02,0.0,10048.04,6658.06,3389.98
+ORD-00089,2025-05-21,Denim Jeans,Clothing,Central,Online,Kavin,5,1884.27,0.0,9421.35,4982.59,4438.76
+ORD-00090,2025-01-18,Water Bottle,Home & Kitchen,South,Retail Store,Meera,6,1988.21,0.0,11929.26,6390.86,5538.4
+ORD-00091,2025-01-21,Smart Watch,Electronics,North,Online,Diya,2,6192.7,0.0,12385.4,6882.95,5502.45
+ORD-00092,2025-04-25,Storage Box,Home & Kitchen,Central,Online,Meera,7,698.89,0.0,4892.23,2795.13,2097.1
+ORD-00093,2025-06-05,Mixer Grinder,Home & Kitchen,West,Retail Store,Kavin,6,1251.95,0.15,6384.95,4922.18,1462.77
+ORD-00094,2025-09-28,Study Desk,Furniture,East,Distributor,Aarav,7,14175.53,0.0,99228.71,74306.09,24922.62
+ORD-00095,2025-05-21,Water Bottle,Home & Kitchen,North,Distributor,Ishaan,5,4689.03,0.15,19928.38,17405.04,2523.34
+ORD-00096,2025-07-15,Bluetooth Speaker,Electronics,South,Retail Store,Meera,3,2606.05,0.05,7427.24,4903.41,2523.83
+ORD-00097,2025-05-24,Bookshelf,Furniture,North,Distributor,Diya,3,17197.8,0.0,51593.4,33346.1,18247.3
+ORD-00098,2025-03-02,Smart Watch,Electronics,North,Retail Store,Diya,4,11068.7,0.05,42061.06,28316.65,13744.41
+ORD-00099,2025-11-03,Storage Box,Home & Kitchen,West,Online,Kavin,7,2383.67,0.0,16685.69,9723.1,6962.59
+ORD-00100,2025-08-29,Running Shoes,Clothing,West,Online,Diya,6,2139.56,0.0,12837.36,9987.6,2849.76
+ORD-00101,2025-11-17,Office Chair,Furniture,North,Distributor,Ishaan,7,11822.35,0.0,82756.45,57751.92,25004.53
+ORD-00102,2025-04-21,Running Shoes,Clothing,East,Distributor,Ishaan,1,1044.39,0.15,887.73,513.92,373.81
+ORD-00103,2025-04-16,Backpack,Clothing,Central,Retail Store,Ishaan,3,1570.42,0.05,4475.7,3305.2,1170.5
+ORD-00104,2025-11-23,Running Shoes,Clothing,East,Online,Aarav,5,3017.7,0.05,14334.07,9234.39,5099.68
+ORD-00105,2025-10-29,Cotton Shirt,Clothing,West,Distributor,Diya,2,1671.5,0.1,3008.7,2467.77,540.93
+ORD-00106,2025-11-30,Bluetooth Speaker,Electronics,South,Retail Store,Kavin,7,2352.93,0.0,16470.51,10584.34,5886.17
+ORD-00107,2025-10-08,Backpack,Clothing,South,Retail Store,Ishaan,6,4399.74,0.1,23758.6,12855.2,10903.4
+ORD-00108,2025-09-13,Backpack,Clothing,East,Distributor,Ishaan,3,1653.31,0.05,4711.93,3321.47,1390.46
+ORD-00109,2025-10-23,Mixer Grinder,Home & Kitchen,Central,Retail Store,Ishaan,8,5029.17,0.1,36210.02,25112.95,11097.07
+ORD-00110,2025-09-13,Cotton Shirt,Clothing,South,Retail Store,Diya,6,2021.93,0.15,10311.84,8955.18,1356.66
+ORD-00111,2025-05-14,Office Chair,Furniture,West,Online,Diya,4,3523.93,0.05,13390.93,10988.78,2402.15
+ORD-00112,2025-12-12,Office Chair,Furniture,West,Retail Store,Nila,4,17677.8,0.1,63640.08,39682.39,23957.69
+ORD-00113,2025-03-23,Bluetooth Speaker,Electronics,Central,Online,Nila,6,2775.19,0.1,14986.03,11252.94,3733.09
+ORD-00114,2025-01-09,Table Lamp,Furniture,North,Retail Store,Kavin,1,17607.96,0.05,16727.56,8723.44,8004.12
+ORD-00115,2025-10-06,Denim Jeans,Clothing,Central,Online,Nila,6,1650.49,0.15,8417.5,6212.88,2204.62
+ORD-00116,2025-04-08,Mixer Grinder,Home & Kitchen,North,Distributor,Kavin,8,580.04,0.0,4640.32,2834.75,1805.57
+ORD-00117,2025-02-06,Cotton Shirt,Clothing,Central,Online,Aarav,6,3915.36,0.05,22317.55,17049.67,5267.88
+ORD-00118,2025-06-04,Denim Jeans,Clothing,South,Retail Store,Diya,5,3451.12,0.05,16392.82,9417.36,6975.46
+ORD-00119,2025-08-25,USB-C Hub,Electronics,North,Distributor,Meera,7,2774.46,0.2,15536.98,10121.63,5415.35
+ORD-00120,2025-03-07,Study Desk,Furniture,Central,Online,Kavin,2,15864.03,0.1,28555.25,17981.09,10574.16
+ORD-00121,2025-01-03,Running Shoes,Clothing,Central,Online,Ishaan,4,507.73,0.05,1929.37,1133.37,796.0
+ORD-00122,2025-04-05,Storage Box,Home & Kitchen,East,Distributor,Aarav,3,2217.19,0.1,5986.41,4542.99,1443.42
+ORD-00123,2025-05-13,Wireless Headphones,Electronics,Central,Retail Store,Aarav,5,8038.46,0.05,38182.68,30572.78,7609.9
+ORD-00124,2025-05-05,Cotton Shirt,Clothing,North,Online,Aarav,4,716.46,0.05,2722.55,1527.04,1195.51
+ORD-00125,2025-08-26,Table Lamp,Furniture,South,Online,Nila,3,7203.81,0.0,21611.43,16133.14,5478.29
+ORD-00126,2025-09-13,Wireless Headphones,Electronics,North,Online,Nila,1,7739.18,0.15,6578.3,4936.19,1642.11
+ORD-00127,2025-06-11,Office Chair,Furniture,South,Retail Store,Ishaan,1,10891.26,0.2,8713.01,6857.05,1855.96
+ORD-00128,2025-04-16,Table Lamp,Furniture,South,Online,Meera,7,3351.28,0.0,23458.96,17355.96,6103.0
+ORD-00129,2025-07-30,Study Desk,Furniture,East,Distributor,Meera,4,16769.73,0.0,67078.92,41274.6,25804.32
+ORD-00130,2025-05-21,Denim Jeans,Clothing,East,Distributor,Ishaan,3,1890.09,0.0,5670.27,3951.8,1718.47
+ORD-00131,2025-11-12,Cotton Shirt,Clothing,West,Retail Store,Nila,7,4195.52,0.1,26431.78,14560.17,11871.61
+ORD-00132,2025-11-06,Water Bottle,Home & Kitchen,East,Online,Nila,8,3766.68,0.0,30133.44,21184.95,8948.49
+ORD-00133,2025-03-29,Study Desk,Furniture,North,Distributor,Aarav,4,6756.03,0.1,24321.71,15163.3,9158.41
+ORD-00134,2025-06-08,Table Lamp,Furniture,East,Retail Store,Ishaan,2,17388.14,0.1,31298.65,25854.22,5444.43
+ORD-00135,2025-02-12,Mixer Grinder,Home & Kitchen,East,Online,Aarav,5,2906.12,0.05,13804.07,8795.17,5008.9
+ORD-00136,2025-11-18,Storage Box,Home & Kitchen,South,Retail Store,Aarav,1,3502.86,0.05,3327.72,2406.6,921.12
+ORD-00137,2025-08-17,Bookshelf,Furniture,West,Retail Store,Ishaan,7,8957.02,0.0,62699.14,33640.74,29058.4
+ORD-00138,2025-03-09,Mixer Grinder,Home & Kitchen,East,Retail Store,Ishaan,2,4322.93,0.15,7348.98,5795.06,1553.92
+ORD-00139,2025-02-18,Smart Watch,Electronics,East,Retail Store,Aarav,2,11927.68,0.0,23855.36,17912.91,5942.45
+ORD-00140,2025-04-24,Storage Box,Home & Kitchen,North,Distributor,Ishaan,8,3593.11,0.15,24433.15,18690.91,5742.24
+ORD-00141,2025-10-17,Smart Watch,Electronics,Central,Online,Kavin,2,4279.33,0.0,8558.66,6335.04,2223.62
+ORD-00142,2025-07-17,Storage Box,Home & Kitchen,Central,Online,Nila,5,3660.47,0.05,17387.23,13720.84,3666.39
+ORD-00143,2025-06-09,Bookshelf,Furniture,East,Distributor,Ishaan,4,7274.86,0.0,29099.44,20775.86,8323.58
+ORD-00144,2025-03-12,Backpack,Clothing,North,Distributor,Nila,1,4398.09,0.05,4178.19,3346.3,831.89
+ORD-00145,2025-01-15,Wireless Headphones,Electronics,North,Distributor,Diya,3,1509.28,0.05,4301.45,3023.68,1277.77
+ORD-00146,2025-07-05,Backpack,Clothing,Central,Distributor,Ishaan,6,680.43,0.05,3878.45,3117.9,760.55
+ORD-00147,2025-04-29,Backpack,Clothing,North,Distributor,Diya,4,3125.98,0.0,12503.92,8709.88,3794.04
+ORD-00148,2025-09-19,USB-C Hub,Electronics,North,Retail Store,Ishaan,7,6373.65,0.2,35692.44,27924.17,7768.27
+ORD-00149,2025-12-03,Smart Watch,Electronics,East,Online,Ishaan,6,3353.24,0.05,19113.47,15070.0,4043.47
+ORD-00150,2025-09-19,Mixer Grinder,Home & Kitchen,West,Retail Store,Meera,6,5601.43,0.1,30247.72,19637.56,10610.16
+ORD-00151,2025-10-11,Cookware Set,Home & Kitchen,South,Retail Store,Kavin,6,4853.58,0.05,27665.41,15860.97,11804.44
+ORD-00152,2025-05-08,Wireless Headphones,Electronics,West,Online,Diya,3,9169.42,0.2,22006.61,14478.34,7528.27
+ORD-00153,2025-05-25,Study Desk,Furniture,Central,Retail Store,Diya,2,13097.05,0.05,24884.39,13731.68,11152.71
+ORD-00154,2025-04-01,Smart Watch,Electronics,East,Online,Ishaan,6,8696.32,0.1,46960.13,37804.05,9156.08
+ORD-00155,2025-06-10,USB-C Hub,Electronics,South,Online,Diya,3,2775.18,0.1,7492.99,4780.14,2712.85
+ORD-00156,2025-05-14,Office Chair,Furniture,South,Online,Nila,6,5164.75,0.05,29439.07,20852.15,8586.92
+ORD-00157,2025-08-16,Backpack,Clothing,Central,Retail Store,Ishaan,4,2235.91,0.0,8943.64,5573.32,3370.32
+ORD-00158,2025-06-29,Denim Jeans,Clothing,East,Distributor,Nila,7,1245.75,0.15,7412.21,6788.25,623.96
+ORD-00159,2025-02-13,USB-C Hub,Electronics,East,Online,Diya,2,3802.55,0.1,6844.59,4326.46,2518.13
+ORD-00160,2025-03-23,Wireless Headphones,Electronics,Central,Distributor,Diya,6,5312.25,0.0,31873.5,23063.55,8809.95
+ORD-00161,2025-12-03,USB-C Hub,Electronics,West,Distributor,Ishaan,3,9922.11,0.0,29766.33,18127.31,11639.02
+ORD-00162,2025-09-13,Denim Jeans,Clothing,West,Distributor,Aarav,5,1194.91,0.1,5377.1,4649.53,727.57
+ORD-00163,2025-03-18,Office Chair,Furniture,Central,Retail Store,Ishaan,6,7839.94,0.0,47039.64,25337.84,21701.8
+ORD-00164,2025-06-08,Water Bottle,Home & Kitchen,West,Distributor,Kavin,5,2770.97,0.15,11776.62,7672.3,4104.32
+ORD-00165,2025-02-01,USB-C Hub,Electronics,East,Retail Store,Kavin,4,3046.3,0.1,10966.68,9166.7,1799.98
+ORD-00166,2025-08-21,Smart Watch,Electronics,South,Online,Aarav,1,2312.43,0.15,1965.57,1386.9,578.67
+ORD-00167,2025-02-01,Cotton Shirt,Clothing,West,Distributor,Nila,4,3874.19,0.0,15496.76,7673.39,7823.37
+ORD-00168,2025-07-17,Denim Jeans,Clothing,West,Online,Meera,5,4241.75,0.05,20148.31,15758.17,4390.14
+ORD-00169,2025-12-26,Cookware Set,Home & Kitchen,West,Distributor,Ishaan,2,3392.97,0.05,6446.64,4443.39,2003.25
+ORD-00170,2025-10-31,Storage Box,Home & Kitchen,South,Online,Kavin,7,1428.31,0.1,8998.35,7680.47,1317.88
+ORD-00171,2025-10-25,Storage Box,Home & Kitchen,South,Online,Diya,4,836.3,0.05,3177.94,2484.35,693.59
+ORD-00172,2025-07-08,Table Lamp,Furniture,Central,Distributor,Kavin,5,6262.18,0.1,28179.81,21214.52,6965.29
+ORD-00173,2025-12-13,Wireless Headphones,Electronics,West,Distributor,Ishaan,8,7111.46,0.15,48357.93,27835.27,20522.66
+ORD-00174,2025-06-01,USB-C Hub,Electronics,West,Retail Store,Kavin,3,3685.26,0.0,11055.78,7068.93,3986.85
+ORD-00175,2025-10-19,Wireless Headphones,Electronics,North,Online,Ishaan,4,11535.37,0.05,43834.41,28738.77,15095.64
+ORD-00176,2025-01-23,Bluetooth Speaker,Electronics,Central,Distributor,Nila,1,9891.63,0.2,7913.3,7427.31,485.99
+ORD-00177,2025-10-29,Smart Watch,Electronics,South,Retail Store,Kavin,3,1808.02,0.0,5424.06,2819.22,2604.84
+ORD-00178,2025-09-26,Running Shoes,Clothing,West,Online,Ishaan,1,2492.93,0.05,2368.28,1455.42,912.86
+ORD-00179,2025-01-25,Mixer Grinder,Home & Kitchen,South,Distributor,Aarav,7,2313.76,0.1,14576.69,11935.44,2641.25
+ORD-00180,2025-11-18,USB-C Hub,Electronics,South,Online,Meera,7,8515.7,0.0,59609.9,38525.02,21084.88
+ORD-00181,2025-06-12,Running Shoes,Clothing,North,Retail Store,Aarav,8,3166.87,0.05,24068.21,15269.65,8798.56
+ORD-00182,2025-12-30,Office Chair,Furniture,West,Online,Meera,7,15139.8,0.05,100679.67,66740.9,33938.77
+ORD-00183,2025-09-21,Table Lamp,Furniture,East,Retail Store,Ishaan,8,13590.25,0.05,103285.9,82248.79,21037.11
+ORD-00184,2025-07-23,Water Bottle,Home & Kitchen,East,Retail Store,Kavin,5,253.55,0.05,1204.36,901.08,303.28
+ORD-00185,2025-09-16,Cotton Shirt,Clothing,North,Online,Kavin,8,2931.88,0.1,21109.54,14159.28,6950.26
+ORD-00186,2025-02-25,Mixer Grinder,Home & Kitchen,East,Distributor,Diya,8,1649.66,0.0,13197.28,7326.21,5871.07
+ORD-00187,2025-08-22,Cookware Set,Home & Kitchen,Central,Distributor,Kavin,1,6080.83,0.0,6080.83,3882.99,2197.84
+ORD-00188,2025-03-24,Study Desk,Furniture,Central,Online,Meera,2,16422.59,0.0,32845.18,21158.37,11686.81
+ORD-00189,2025-03-05,Running Shoes,Clothing,East,Distributor,Ishaan,4,1688.84,0.0,6755.36,4966.25,1789.11
+ORD-00190,2025-01-21,Cotton Shirt,Clothing,East,Online,Aarav,8,1043.41,0.0,8347.28,4169.33,4177.95
+ORD-00191,2025-12-03,Bluetooth Speaker,Electronics,Central,Retail Store,Nila,1,2540.45,0.0,2540.45,1831.22,709.23
+ORD-00192,2025-02-16,Wireless Headphones,Electronics,Central,Distributor,Nila,5,6954.33,0.1,31294.49,22943.31,8351.18
+ORD-00193,2025-11-15,Smart Watch,Electronics,East,Online,Ishaan,8,4828.26,0.1,34763.47,18754.17,16009.3
+ORD-00194,2025-07-18,Running Shoes,Clothing,West,Online,Aarav,6,731.75,0.1,3951.45,2430.89,1520.56
+ORD-00195,2025-11-12,Office Chair,Furniture,East,Online,Nila,2,15050.18,0.15,25585.31,14609.46,10975.85
+ORD-00196,2025-07-09,USB-C Hub,Electronics,West,Online,Meera,7,11666.26,0.0,81663.82,60017.74,21646.08
+ORD-00197,2025-12-09,Bookshelf,Furniture,East,Distributor,Meera,6,13628.14,0.15,69503.51,50839.01,18664.5
+ORD-00198,2025-07-18,Water Bottle,Home & Kitchen,West,Online,Diya,2,3149.51,0.15,5354.17,4410.85,943.32
+ORD-00199,2025-12-12,Table Lamp,Furniture,Central,Retail Store,Aarav,2,11593.5,0.1,20868.3,17997.61,2870.69
+ORD-00200,2025-06-14,Cotton Shirt,Clothing,South,Distributor,Meera,7,3465.84,0.0,24260.88,17800.45,6460.43
+ORD-00201,2025-04-26,Table Lamp,Furniture,Central,Online,Kavin,7,3147.1,0.0,22029.7,11583.37,10446.33
+ORD-00202,2025-02-18,Wireless Headphones,Electronics,North,Online,Ishaan,4,5740.07,0.0,22960.28,15252.88,7707.4
+ORD-00203,2025-04-30,Bluetooth Speaker,Electronics,North,Online,Meera,4,3580.9,0.05,13607.42,9154.68,4452.74
+ORD-00204,2025-02-22,Office Chair,Furniture,South,Online,Kavin,7,2884.83,0.0,20193.81,13336.23,6857.58
+ORD-00205,2025-11-26,Denim Jeans,Clothing,West,Distributor,Ishaan,5,477.85,0.05,2269.79,1252.02,1017.77
+ORD-00206,2025-02-03,USB-C Hub,Electronics,East,Online,Aarav,1,10237.73,0.05,9725.84,5316.21,4409.63
+ORD-00207,2025-09-22,USB-C Hub,Electronics,East,Distributor,Meera,7,1815.86,0.2,10168.82,7088.31,3080.51
+ORD-00208,2025-09-23,Table Lamp,Furniture,South,Online,Aarav,2,7750.14,0.0,15500.28,8841.67,6658.61
+ORD-00209,2025-05-28,Smart Watch,Electronics,West,Retail Store,Ishaan,6,2830.8,0.0,16984.8,11804.87,5179.93
+ORD-00210,2025-08-27,Water Bottle,Home & Kitchen,East,Distributor,Diya,1,493.62,0.05,468.94,255.29,213.65
+ORD-00211,2025-09-05,Bluetooth Speaker,Electronics,Central,Retail Store,Aarav,3,11293.36,0.2,27104.06,19733.84,7370.22
+ORD-00212,2025-02-10,Bookshelf,Furniture,North,Distributor,Diya,7,1437.3,0.0,10061.1,5156.06,4905.04
+ORD-00213,2025-05-03,Smart Watch,Electronics,South,Retail Store,Aarav,3,2960.95,0.0,8882.85,4502.89,4379.96
+ORD-00214,2025-03-24,Cotton Shirt,Clothing,Central,Distributor,Nila,5,2533.66,0.1,11401.47,8987.23,2414.24
+ORD-00215,2025-06-24,Table Lamp,Furniture,West,Online,Aarav,1,6382.12,0.2,5105.7,4537.86,567.84
+ORD-00216,2025-04-11,Bluetooth Speaker,Electronics,West,Distributor,Aarav,6,9751.3,0.0,58507.8,35353.53,23154.27
+ORD-00217,2025-08-29,Smart Watch,Electronics,South,Distributor,Meera,8,5561.15,0.05,42264.74,25729.99,16534.75
+ORD-00218,2025-01-19,Smart Watch,Electronics,East,Distributor,Nila,3,2500.18,0.15,6375.46,4177.92,2197.54
+ORD-00219,2025-01-03,Storage Box,Home & Kitchen,Central,Online,Nila,5,5363.92,0.1,24137.64,14993.09,9144.55
+ORD-00220,2025-12-10,Cotton Shirt,Clothing,West,Online,Meera,4,3726.79,0.05,14161.8,8311.74,5850.06
+ORD-00221,2025-05-19,Mixer Grinder,Home & Kitchen,Central,Distributor,Aarav,3,4737.89,0.05,13502.99,7489.0,6013.99
+ORD-00222,2025-09-21,Table Lamp,Furniture,Central,Retail Store,Diya,3,16695.61,0.15,42573.81,38278.76,4295.05
+ORD-00223,2025-04-30,Study Desk,Furniture,East,Online,Meera,6,16292.71,0.0,97756.26,48059.46,49696.8
+ORD-00224,2025-02-07,Denim Jeans,Clothing,North,Distributor,Meera,4,3980.32,0.0,15921.28,9401.57,6519.71
+ORD-00225,2025-06-20,Smart Watch,Electronics,South,Online,Ishaan,4,3650.95,0.1,13143.42,8710.38,4433.04
+ORD-00226,2025-09-10,Running Shoes,Clothing,South,Distributor,Ishaan,1,2492.32,0.1,2243.09,1240.22,1002.87
+ORD-00227,2025-12-28,Cookware Set,Home & Kitchen,East,Distributor,Nila,7,4947.0,0.05,32897.55,24137.43,8760.12
+ORD-00228,2025-08-07,Running Shoes,Clothing,West,Distributor,Meera,4,453.01,0.0,1812.04,1337.47,474.57
+ORD-00229,2025-06-28,Smart Watch,Electronics,South,Online,Diya,8,8682.31,0.1,62512.63,37503.31,25009.32
+ORD-00230,2025-03-12,Backpack,Clothing,West,Distributor,Kavin,5,466.0,0.0,2330.0,1121.8,1208.2
+ORD-00231,2025-12-27,Backpack,Clothing,East,Retail Store,Nila,2,1663.5,0.05,3160.65,2193.99,966.66
+ORD-00232,2025-08-14,USB-C Hub,Electronics,South,Retail Store,Nila,4,2823.91,0.1,10166.08,7103.68,3062.4
+ORD-00233,2025-11-04,Wireless Headphones,Electronics,East,Retail Store,Ishaan,1,1699.11,0.0,1699.11,1107.98,591.13
+ORD-00234,2025-10-31,Bookshelf,Furniture,Central,Retail Store,Aarav,3,8397.0,0.05,23931.45,16382.3,7549.15
+ORD-00235,2025-04-29,Wireless Headphones,Electronics,West,Online,Aarav,5,4026.27,0.15,17111.65,10200.12,6911.53
+ORD-00236,2025-11-21,Mixer Grinder,Home & Kitchen,South,Retail Store,Aarav,6,3305.61,0.05,18841.98,15405.35,3436.63
+ORD-00237,2025-07-28,USB-C Hub,Electronics,East,Retail Store,Meera,3,10726.95,0.05,30571.81,18985.88,11585.93
+ORD-00238,2025-04-07,Study Desk,Furniture,South,Retail Store,Kavin,6,7332.79,0.1,39597.07,22884.29,16712.78
+ORD-00239,2025-12-20,USB-C Hub,Electronics,North,Online,Aarav,4,896.51,0.0,3586.04,2526.08,1059.96
+ORD-00240,2025-11-07,Running Shoes,Clothing,South,Retail Store,Meera,7,4463.23,0.0,31242.61,16157.98,15084.63
+ORD-00241,2025-08-12,Cookware Set,Home & Kitchen,West,Retail Store,Nila,6,3724.23,0.0,22345.38,12936.54,9408.84
+ORD-00242,2025-07-16,Cookware Set,Home & Kitchen,East,Distributor,Nila,4,1729.39,0.05,6571.68,3460.25,3111.43
+ORD-00243,2025-10-06,Wireless Headphones,Electronics,West,Online,Kavin,7,1885.67,0.1,11879.72,8837.04,3042.68
+ORD-00244,2025-01-22,Backpack,Clothing,East,Distributor,Kavin,8,4319.28,0.1,31098.82,21117.42,9981.4
+ORD-00245,2025-05-19,USB-C Hub,Electronics,South,Distributor,Meera,1,6841.7,0.05,6499.61,4480.58,2019.03
+ORD-00246,2025-05-07,Running Shoes,Clothing,West,Distributor,Meera,2,2557.53,0.0,5115.06,2874.39,2240.67
+ORD-00247,2025-12-23,Backpack,Clothing,North,Online,Ishaan,3,3382.87,0.1,9133.75,6671.79,2461.96
+ORD-00248,2025-09-23,Water Bottle,Home & Kitchen,West,Distributor,Nila,1,1143.8,0.0,1143.8,677.15,466.65
+ORD-00249,2025-05-20,Bluetooth Speaker,Electronics,North,Distributor,Meera,8,4589.02,0.15,31205.34,18842.38,12362.96
+ORD-00250,2025-11-25,Table Lamp,Furniture,North,Distributor,Ishaan,2,16045.59,0.0,32091.18,23292.91,8798.27
+ORD-00251,2025-03-14,Cotton Shirt,Clothing,Central,Distributor,Meera,7,523.97,0.15,3117.62,2346.38,771.24
+ORD-00252,2025-11-18,Study Desk,Furniture,North,Distributor,Diya,7,5109.9,0.0,35769.3,23056.33,12712.97
+ORD-00253,2025-05-09,Cotton Shirt,Clothing,South,Online,Meera,7,934.17,0.15,5558.31,4765.28,793.03
+ORD-00254,2025-07-16,Running Shoes,Clothing,West,Distributor,Meera,5,2759.54,0.05,13107.82,6674.21,6433.61
+ORD-00255,2025-04-26,Bookshelf,Furniture,South,Distributor,Diya,5,10062.75,0.0,50313.75,28975.67,21338.08
+ORD-00256,2025-07-20,Bookshelf,Furniture,West,Distributor,Aarav,1,5991.71,0.0,5991.71,3709.56,2282.15
+ORD-00257,2025-10-25,Running Shoes,Clothing,West,Online,Nila,1,1963.47,0.0,1963.47,1328.29,635.18
+ORD-00258,2025-05-18,Cotton Shirt,Clothing,West,Online,Nila,6,2903.65,0.15,14808.62,9001.67,5806.95
+ORD-00259,2025-05-20,Mixer Grinder,Home & Kitchen,North,Online,Ishaan,3,2339.75,0.0,7019.25,4319.13,2700.12
+ORD-00260,2025-11-08,Storage Box,Home & Kitchen,West,Retail Store,Nila,7,804.59,0.05,5350.52,4295.91,1054.61
+ORD-00261,2025-06-09,Denim Jeans,Clothing,East,Online,Ishaan,5,905.46,0.0,4527.3,3077.73,1449.57
+ORD-00262,2025-04-21,Storage Box,Home & Kitchen,East,Distributor,Nila,5,1484.26,0.15,6308.1,5394.69,913.41
+ORD-00263,2025-05-09,Storage Box,Home & Kitchen,South,Distributor,Diya,3,3752.34,0.0,11257.02,6377.84,4879.18
+ORD-00264,2025-12-29,Office Chair,Furniture,Central,Retail Store,Diya,7,9952.39,0.0,69666.73,50639.41,19027.32
+ORD-00265,2025-09-18,Running Shoes,Clothing,East,Online,Nila,8,4002.79,0.1,28820.09,21755.13,7064.96
+ORD-00266,2025-01-25,Table Lamp,Furniture,Central,Distributor,Diya,2,8808.22,0.1,15854.8,9015.79,6839.01
+ORD-00267,2025-04-25,Table Lamp,Furniture,South,Retail Store,Ishaan,8,9459.05,0.0,75672.4,49372.17,26300.23
+ORD-00268,2025-04-21,Bookshelf,Furniture,South,Online,Ishaan,3,10977.59,0.15,27992.85,23174.61,4818.24
+ORD-00269,2025-08-27,Storage Box,Home & Kitchen,North,Retail Store,Meera,3,1742.41,0.1,4704.51,2909.15,1795.36
+ORD-00270,2025-03-02,Table Lamp,Furniture,Central,Distributor,Nila,1,15897.49,0.0,15897.49,9506.55,6390.94
+ORD-00271,2025-11-07,Bookshelf,Furniture,South,Retail Store,Meera,1,13120.58,0.0,13120.58,6968.57,6152.01
+ORD-00272,2025-10-20,USB-C Hub,Electronics,South,Retail Store,Meera,3,2362.39,0.2,5669.74,3427.65,2242.09
+ORD-00273,2025-07-08,Cookware Set,Home & Kitchen,South,Retail Store,Nila,3,5154.43,0.0,15463.29,9247.62,6215.67
+ORD-00274,2025-11-25,Wireless Headphones,Electronics,East,Online,Meera,2,4541.85,0.05,8629.51,6286.0,2343.51
+ORD-00275,2025-12-28,Mixer Grinder,Home & Kitchen,North,Distributor,Aarav,5,1539.21,0.0,7696.05,4841.64,2854.41
+ORD-00276,2025-12-12,Cotton Shirt,Clothing,Central,Retail Store,Meera,5,3649.57,0.1,16423.07,12449.52,3973.55
+ORD-00277,2025-06-09,Cookware Set,Home & Kitchen,North,Distributor,Nila,5,3032.91,0.1,13648.09,11105.55,2542.54
+ORD-00278,2025-04-14,Mixer Grinder,Home & Kitchen,Central,Retail Store,Aarav,2,4303.73,0.05,8177.09,4802.3,3374.79
+ORD-00279,2025-06-23,Wireless Headphones,Electronics,West,Retail Store,Ishaan,1,4735.8,0.05,4499.01,3601.52,897.49
+ORD-00280,2025-07-16,USB-C Hub,Electronics,West,Distributor,Kavin,4,11870.61,0.05,45108.32,32470.66,12637.66
+ORD-00281,2025-05-03,Table Lamp,Furniture,North,Distributor,Aarav,5,3199.61,0.1,14398.25,8561.24,5837.01
+ORD-00282,2025-01-08,Mixer Grinder,Home & Kitchen,West,Online,Nila,2,2015.84,0.1,3628.51,2460.86,1167.65
+ORD-00283,2025-10-02,Denim Jeans,Clothing,North,Retail Store,Kavin,5,3404.11,0.0,17020.55,12318.71,4701.84
+ORD-00284,2025-02-17,Office Chair,Furniture,East,Retail Store,Aarav,5,12688.59,0.0,63442.95,37527.35,25915.6
+ORD-00285,2025-03-11,Table Lamp,Furniture,East,Distributor,Ishaan,5,4718.38,0.0,23591.9,16756.2,6835.7
+ORD-00286,2025-08-16,Study Desk,Furniture,Central,Online,Ishaan,3,13935.01,0.05,39714.78,29444.83,10269.95
+ORD-00287,2025-12-24,Study Desk,Furniture,South,Online,Aarav,2,8169.51,0.1,14705.12,12404.8,2300.32
+ORD-00288,2025-10-01,Bookshelf,Furniture,North,Retail Store,Aarav,1,3190.55,0.05,3031.02,2037.84,993.18
+ORD-00289,2025-02-15,Wireless Headphones,Electronics,East,Distributor,Aarav,3,4485.64,0.15,11438.38,6896.57,4541.81
+ORD-00290,2025-03-12,Mixer Grinder,Home & Kitchen,West,Retail Store,Ishaan,5,6340.63,0.0,31703.15,21143.51,10559.64
+ORD-00291,2025-02-15,Water Bottle,Home & Kitchen,North,Retail Store,Meera,3,6299.42,0.0,18898.26,14303.32,4594.94
+ORD-00292,2025-08-12,Bluetooth Speaker,Electronics,East,Online,Kavin,5,8343.35,0.15,35459.24,20455.45,15003.79
+ORD-00293,2025-10-12,USB-C Hub,Electronics,North,Retail Store,Kavin,7,8350.42,0.1,52607.65,34461.25,18146.4
+ORD-00294,2025-07-07,Bluetooth Speaker,Electronics,East,Retail Store,Aarav,8,10677.36,0.0,85418.88,47269.8,38149.08
+ORD-00295,2025-02-26,USB-C Hub,Electronics,Central,Retail Store,Nila,2,2688.82,0.1,4839.88,4126.31,713.57
+ORD-00296,2025-12-06,Cotton Shirt,Clothing,North,Distributor,Nila,2,1712.8,0.0,3425.6,1899.1,1526.5
+ORD-00297,2025-02-23,Storage Box,Home & Kitchen,North,Distributor,Diya,8,2252.84,0.0,18022.72,11753.58,6269.14
+ORD-00298,2025-04-04,Denim Jeans,Clothing,North,Retail Store,Nila,3,3742.02,0.1,10103.45,7800.31,2303.14
+ORD-00299,2025-03-05,Bluetooth Speaker,Electronics,North,Online,Meera,6,7590.01,0.05,43263.06,24049.77,19213.29
+ORD-00300,2025-08-09,Storage Box,Home & Kitchen,South,Distributor,Aarav,2,4344.46,0.0,8688.92,6723.25,1965.67
+ORD-00301,2025-08-15,Backpack,Clothing,South,Distributor,Kavin,4,3552.55,0.0,14210.2,7159.83,7050.37
+ORD-00302,2025-04-05,Water Bottle,Home & Kitchen,West,Retail Store,Diya,4,6175.92,0.0,24703.68,14274.99,10428.69
+ORD-00303,2025-05-26,Denim Jeans,Clothing,East,Retail Store,Ishaan,5,893.41,0.15,3796.99,2951.49,845.5
+ORD-00304,2025-06-21,USB-C Hub,Electronics,South,Retail Store,Meera,3,3377.16,0.0,10131.48,5423.31,4708.17
+ORD-00305,2025-11-24,Water Bottle,Home & Kitchen,West,Distributor,Diya,6,3131.13,0.1,16908.1,14195.28,2712.82
+ORD-00306,2025-03-17,USB-C Hub,Electronics,West,Retail Store,Diya,7,9567.79,0.0,66974.53,36479.1,30495.43
+ORD-00307,2025-03-26,Bookshelf,Furniture,South,Online,Ishaan,2,7481.89,0.0,14963.78,10466.99,4496.79
+ORD-00308,2025-04-26,Mixer Grinder,Home & Kitchen,Central,Distributor,Diya,1,2359.31,0.1,2123.38,1563.38,560.0
+ORD-00309,2025-03-29,Wireless Headphones,Electronics,West,Distributor,Nila,2,9546.29,0.05,18137.95,12296.46,5841.49
+ORD-00310,2025-05-23,Storage Box,Home & Kitchen,Central,Online,Diya,2,772.26,0.05,1467.29,860.77,606.52
+ORD-00311,2025-12-09,USB-C Hub,Electronics,Central,Online,Nila,1,9321.4,0.1,8389.26,4996.34,3392.92
+ORD-00312,2025-04-13,Smart Watch,Electronics,West,Distributor,Diya,4,8152.23,0.1,29348.03,18299.58,11048.45
+ORD-00313,2025-08-26,Office Chair,Furniture,South,Distributor,Nila,7,4399.05,0.0,30793.35,21144.84,9648.51
+ORD-00314,2025-02-15,Water Bottle,Home & Kitchen,North,Online,Ishaan,5,5519.11,0.0,27595.55,19677.62,7917.93
+ORD-00315,2025-01-06,Smart Watch,Electronics,Central,Online,Diya,4,1513.03,0.1,5446.91,4463.62,983.29
+ORD-00316,2025-05-03,Cotton Shirt,Clothing,South,Retail Store,Diya,3,1693.35,0.0,5080.05,3834.46,1245.59
+ORD-00317,2025-10-11,Storage Box,Home & Kitchen,North,Distributor,Meera,8,851.19,0.0,6809.52,3425.13,3384.39
+ORD-00318,2025-04-19,Backpack,Clothing,West,Online,Meera,2,468.76,0.05,890.64,451.24,439.4
+ORD-00319,2025-08-17,USB-C Hub,Electronics,East,Retail Store,Diya,7,2746.3,0.15,16340.49,10054.01,6286.48
+ORD-00320,2025-04-17,Wireless Headphones,Electronics,East,Retail Store,Nila,2,8639.13,0.0,17278.26,9093.39,8184.87
+ORD-00321,2025-07-16,Storage Box,Home & Kitchen,Central,Distributor,Aarav,7,272.6,0.0,1908.2,978.61,929.59
+ORD-00322,2025-08-17,Denim Jeans,Clothing,West,Online,Diya,8,3441.19,0.0,27529.52,15531.51,11998.01
+ORD-00323,2025-11-02,Water Bottle,Home & Kitchen,West,Retail Store,Ishaan,1,4482.35,0.0,4482.35,3023.02,1459.33
+ORD-00324,2025-03-03,Smart Watch,Electronics,East,Distributor,Diya,2,1919.24,0.0,3838.48,2251.5,1586.98
+ORD-00325,2025-08-29,Backpack,Clothing,Central,Online,Ishaan,6,2636.12,0.15,13444.21,11764.9,1679.31
+ORD-00326,2025-02-14,Backpack,Clothing,South,Online,Aarav,4,3676.8,0.0,14707.2,9553.72,5153.48
+ORD-00327,2025-01-02,Cotton Shirt,Clothing,North,Online,Aarav,3,1257.93,0.1,3396.41,2888.7,507.71
+ORD-00328,2025-12-09,Backpack,Clothing,West,Distributor,Aarav,2,3743.21,0.05,7112.1,4320.77,2791.33
+ORD-00329,2025-08-20,Bluetooth Speaker,Electronics,South,Online,Ishaan,1,1855.37,0.05,1762.6,940.77,821.83
+ORD-00330,2025-06-19,Denim Jeans,Clothing,East,Online,Aarav,6,4358.45,0.05,24843.16,16311.94,8531.22
+ORD-00331,2025-02-19,USB-C Hub,Electronics,South,Online,Aarav,4,11993.38,0.0,47973.52,31657.04,16316.48
+ORD-00332,2025-02-12,Storage Box,Home & Kitchen,East,Distributor,Diya,5,4859.13,0.0,24295.65,12285.52,12010.13
+ORD-00333,2025-04-30,Office Chair,Furniture,West,Retail Store,Diya,7,11352.36,0.15,67546.54,50218.23,17328.31
+ORD-00334,2025-01-25,USB-C Hub,Electronics,North,Distributor,Meera,6,3517.95,0.15,17941.54,11982.87,5958.67
+ORD-00335,2025-03-10,Water Bottle,Home & Kitchen,North,Online,Ishaan,3,5222.03,0.1,14099.48,11156.68,2942.8
+ORD-00336,2025-11-21,Wireless Headphones,Electronics,North,Online,Kavin,8,4484.17,0.05,34079.69,24515.24,9564.45
+ORD-00337,2025-11-11,Study Desk,Furniture,East,Retail Store,Ishaan,3,6486.96,0.1,17514.79,10129.68,7385.11
+ORD-00338,2025-01-01,USB-C Hub,Electronics,Central,Online,Nila,7,2627.6,0.15,15634.22,11339.0,4295.22
+ORD-00339,2025-01-13,Water Bottle,Home & Kitchen,Central,Online,Diya,4,3681.11,0.15,12515.77,9008.14,3507.63
+ORD-00340,2025-11-17,Cotton Shirt,Clothing,Central,Retail Store,Meera,2,4193.11,0.0,8386.22,5766.26,2619.96
+ORD-00341,2025-11-07,Mixer Grinder,Home & Kitchen,East,Distributor,Aarav,4,3474.37,0.0,13897.48,8780.33,5117.15
+ORD-00342,2025-10-15,Bluetooth Speaker,Electronics,East,Online,Nila,5,1409.08,0.1,6340.86,3502.91,2837.95
+ORD-00343,2025-04-14,Table Lamp,Furniture,West,Retail Store,Kavin,3,3790.41,0.15,9665.55,8611.28,1054.27
+ORD-00344,2025-09-23,Running Shoes,Clothing,Central,Retail Store,Meera,8,2660.15,0.0,21281.2,10260.21,11020.99
+ORD-00345,2025-04-26,Smart Watch,Electronics,North,Distributor,Kavin,1,4880.85,0.1,4392.77,2823.23,1569.54
+ORD-00346,2025-01-14,Running Shoes,Clothing,North,Online,Kavin,6,3585.59,0.15,18286.51,10458.44,7828.07
+ORD-00347,2025-04-04,Denim Jeans,Clothing,North,Distributor,Nila,3,3630.69,0.0,10892.07,6242.34,4649.73
+ORD-00348,2025-10-25,Study Desk,Furniture,East,Online,Meera,7,10484.88,0.15,62385.04,55752.63,6632.41
+ORD-00349,2025-04-14,Denim Jeans,Clothing,Central,Retail Store,Ishaan,1,3448.86,0.1,3103.97,1871.33,1232.64
+ORD-00350,2025-04-18,Bluetooth Speaker,Electronics,Central,Retail Store,Nila,8,7632.27,0.1,54952.34,36489.13,18463.21
+ORD-00351,2025-11-25,Denim Jeans,Clothing,North,Retail Store,Diya,4,2681.86,0.15,9118.32,7341.99,1776.33
+ORD-00352,2025-07-09,Backpack,Clothing,Central,Distributor,Kavin,1,3472.56,0.0,3472.56,2232.87,1239.69
+ORD-00353,2025-07-12,Cookware Set,Home & Kitchen,North,Distributor,Ishaan,7,928.67,0.0,6500.69,4753.86,1746.83
+ORD-00354,2025-06-26,Wireless Headphones,Electronics,East,Online,Diya,1,2641.04,0.1,2376.94,1390.07,986.87
+ORD-00355,2025-05-05,Backpack,Clothing,Central,Online,Nila,5,2278.0,0.2,9112.0,5858.26,3253.74
+ORD-00356,2025-06-17,Backpack,Clothing,South,Retail Store,Meera,3,3656.25,0.15,9323.44,7314.04,2009.4
+ORD-00357,2025-07-10,Bookshelf,Furniture,Central,Online,Diya,1,17552.26,0.05,16674.65,12833.52,3841.13
+ORD-00358,2025-03-07,USB-C Hub,Electronics,South,Online,Aarav,2,5792.21,0.0,11584.42,8150.62,3433.8
+ORD-00359,2025-01-17,Storage Box,Home & Kitchen,East,Retail Store,Diya,6,2690.29,0.05,15334.65,11522.09,3812.56
+ORD-00360,2025-06-12,Table Lamp,Furniture,Central,Online,Ishaan,2,1945.87,0.15,3307.98,2978.68,329.3
+ORD-00361,2025-09-06,Smart Watch,Electronics,East,Online,Diya,1,3264.54,0.0,3264.54,1761.83,1502.71
+ORD-00362,2025-05-11,Bookshelf,Furniture,West,Online,Nila,5,11322.95,0.0,56614.75,32620.02,23994.73
+ORD-00363,2025-07-04,Bluetooth Speaker,Electronics,East,Online,Diya,6,10157.75,0.1,54851.85,41005.96,13845.89
+ORD-00364,2025-03-16,Mixer Grinder,Home & Kitchen,East,Retail Store,Meera,5,5388.3,0.0,26941.5,19434.62,7506.88
+ORD-00365,2025-08-24,Smart Watch,Electronics,Central,Retail Store,Nila,1,2776.35,0.05,2637.53,1538.43,1099.1
+ORD-00366,2025-10-06,Smart Watch,Electronics,South,Retail Store,Aarav,8,3075.28,0.05,23372.13,18300.13,5072.0
+ORD-00367,2025-03-22,Mixer Grinder,Home & Kitchen,Central,Online,Meera,4,1570.13,0.0,6280.52,3730.63,2549.89
+ORD-00368,2025-11-19,Denim Jeans,Clothing,South,Distributor,Aarav,6,3988.92,0.1,21540.17,13485.31,8054.86
+ORD-00369,2025-01-23,Bluetooth Speaker,Electronics,East,Retail Store,Ishaan,8,6254.91,0.2,40031.42,33253.14,6778.28
+ORD-00370,2025-09-08,Cotton Shirt,Clothing,North,Online,Ishaan,5,2079.06,0.0,10395.3,5067.02,5328.28
+ORD-00371,2025-09-30,USB-C Hub,Electronics,East,Distributor,Kavin,4,8464.23,0.1,30471.23,20710.63,9760.6
+ORD-00372,2025-09-19,Backpack,Clothing,Central,Retail Store,Ishaan,8,3795.94,0.15,25812.39,23091.61,2720.78
+ORD-00373,2025-03-02,Bookshelf,Furniture,Central,Online,Kavin,6,14971.41,0.0,89828.46,62240.87,27587.59
+ORD-00374,2025-07-18,Storage Box,Home & Kitchen,East,Distributor,Ishaan,4,1843.86,0.1,6637.9,5301.01,1336.89
+ORD-00375,2025-08-24,Wireless Headphones,Electronics,Central,Retail Store,Diya,1,6520.47,0.15,5542.4,3735.39,1807.01
+ORD-00376,2025-11-10,Office Chair,Furniture,East,Online,Aarav,7,9005.32,0.0,63037.24,47804.57,15232.67
+ORD-00377,2025-02-25,Table Lamp,Furniture,North,Online,Meera,4,2181.36,0.0,8725.44,5921.21,2804.23
+ORD-00378,2025-08-28,Storage Box,Home & Kitchen,West,Online,Nila,4,4652.86,0.0,18611.44,13165.85,5445.59
+ORD-00379,2025-08-30,Mixer Grinder,Home & Kitchen,Central,Retail Store,Kavin,3,6251.41,0.0,18754.23,10965.62,7788.61
+ORD-00380,2025-01-05,Office Chair,Furniture,North,Online,Diya,1,10647.14,0.1,9582.43,6437.1,3145.33
+ORD-00381,2025-02-17,Wireless Headphones,Electronics,South,Online,Kavin,1,2795.92,0.1,2516.33,2126.87,389.46
+ORD-00382,2025-12-08,Bluetooth Speaker,Electronics,East,Distributor,Nila,8,1489.86,0.0,11918.88,8173.36,3745.52
+ORD-00383,2025-08-20,Backpack,Clothing,East,Retail Store,Meera,1,2588.93,0.0,2588.93,1969.35,619.58
+ORD-00384,2025-08-13,Denim Jeans,Clothing,East,Retail Store,Diya,7,2147.38,0.0,15031.66,10800.37,4231.29
+ORD-00385,2025-05-11,Running Shoes,Clothing,West,Online,Diya,5,2435.05,0.1,10957.73,6707.11,4250.62
+ORD-00386,2025-07-13,Smart Watch,Electronics,South,Retail Store,Aarav,8,5178.76,0.05,39358.58,28664.36,10694.22
+ORD-00387,2025-01-06,Smart Watch,Electronics,West,Distributor,Ishaan,8,4649.55,0.0,37196.4,24774.06,12422.34
+ORD-00388,2025-02-21,Smart Watch,Electronics,North,Distributor,Ishaan,2,2142.65,0.2,3428.24,2082.63,1345.61
+ORD-00389,2025-05-11,Cookware Set,Home & Kitchen,West,Retail Store,Diya,4,6418.08,0.15,21821.47,19477.05,2344.42
+ORD-00390,2025-07-06,Cotton Shirt,Clothing,East,Retail Store,Diya,4,2904.34,0.05,11036.49,6041.59,4994.9
+ORD-00391,2025-06-06,Mixer Grinder,Home & Kitchen,West,Distributor,Kavin,7,5330.66,0.15,31717.43,24034.53,7682.9
+ORD-00392,2025-02-27,Bookshelf,Furniture,Central,Distributor,Ishaan,7,7851.33,0.05,52211.34,37270.02,14941.32
+ORD-00393,2025-06-28,Mixer Grinder,Home & Kitchen,South,Online,Nila,2,3603.84,0.15,6126.53,3759.93,2366.6
+ORD-00394,2025-08-27,Running Shoes,Clothing,East,Distributor,Aarav,2,1406.91,0.1,2532.44,1770.76,761.68
+ORD-00395,2025-05-12,Wireless Headphones,Electronics,North,Distributor,Diya,7,7612.97,0.0,53290.79,39580.34,13710.45
+ORD-00396,2025-02-11,Water Bottle,Home & Kitchen,Central,Online,Ishaan,6,6431.74,0.15,32801.87,19750.62,13051.25
+ORD-00397,2025-05-04,Smart Watch,Electronics,West,Online,Aarav,2,3867.1,0.0,7734.2,4714.98,3019.22
+ORD-00398,2025-08-18,USB-C Hub,Electronics,East,Distributor,Meera,8,3006.17,0.0,24049.36,15104.09,8945.27
+ORD-00399,2025-05-16,Office Chair,Furniture,East,Retail Store,Nila,1,7450.92,0.05,7078.37,5790.35,1288.02
+ORD-00400,2025-11-18,Table Lamp,Furniture,North,Online,Diya,6,5193.6,0.05,29603.52,18132.9,11470.62
+ORD-00401,2025-08-24,Bookshelf,Furniture,Central,Online,Meera,8,10245.01,0.0,81960.08,43313.74,38646.34
+ORD-00402,2025-04-15,Smart Watch,Electronics,Central,Online,Kavin,2,1281.64,0.05,2435.12,1297.84,1137.28
+ORD-00403,2025-11-23,Wireless Headphones,Electronics,South,Retail Store,Nila,4,10906.54,0.1,39263.54,27223.13,12040.41
+ORD-00404,2025-05-23,Bookshelf,Furniture,West,Online,Kavin,7,3283.53,0.15,19537.0,13644.94,5892.06
+ORD-00405,2025-11-23,Denim Jeans,Clothing,North,Online,Kavin,6,1391.15,0.0,8346.9,4924.81,3422.09
+ORD-00406,2025-06-10,Backpack,Clothing,East,Retail Store,Kavin,2,3868.56,0.2,6189.7,4630.93,1558.77
+ORD-00407,2025-06-27,Backpack,Clothing,North,Distributor,Diya,7,3614.4,0.1,22770.72,19052.18,3718.54
+ORD-00408,2025-10-08,Denim Jeans,Clothing,East,Distributor,Ishaan,5,2007.71,0.1,9034.69,5289.03,3745.66
+ORD-00409,2025-03-03,Smart Watch,Electronics,West,Distributor,Diya,3,4268.1,0.1,11523.87,6427.42,5096.45
+ORD-00410,2025-06-24,Cotton Shirt,Clothing,Central,Retail Store,Nila,5,1657.47,0.1,7458.62,5685.34,1773.28
+ORD-00411,2025-06-10,Denim Jeans,Clothing,East,Retail Store,Meera,4,701.03,0.1,2523.71,2115.98,407.73
+ORD-00412,2025-04-25,Water Bottle,Home & Kitchen,West,Retail Store,Ishaan,8,3934.41,0.15,26753.99,18110.73,8643.26
+ORD-00413,2025-09-14,Storage Box,Home & Kitchen,Central,Retail Store,Nila,5,3492.32,0.05,16588.52,12564.14,4024.38
+ORD-00414,2025-08-21,Running Shoes,Clothing,East,Online,Kavin,1,385.55,0.15,327.72,267.1,60.62
+ORD-00415,2025-08-20,Study Desk,Furniture,North,Online,Ishaan,7,9170.19,0.1,57772.2,39190.5,18581.7
+ORD-00416,2025-12-26,Office Chair,Furniture,East,Online,Diya,3,10958.64,0.0,32875.92,20227.81,12648.11
+ORD-00417,2025-08-31,Bluetooth Speaker,Electronics,Central,Retail Store,Ishaan,5,5239.23,0.05,24886.34,16790.32,8096.02
+ORD-00418,2025-11-19,Backpack,Clothing,Central,Distributor,Nila,3,2633.35,0.2,6320.04,5341.98,978.06
+ORD-00419,2025-03-08,Bluetooth Speaker,Electronics,West,Distributor,Ishaan,8,6224.33,0.0,49794.64,24941.3,24853.34
+ORD-00420,2025-03-28,Cotton Shirt,Clothing,East,Distributor,Aarav,8,2480.39,0.15,16866.65,10566.49,6300.16
+ORD-00421,2025-09-07,Mixer Grinder,Home & Kitchen,North,Distributor,Diya,7,1437.88,0.0,10065.16,6186.47,3878.69
+ORD-00422,2025-10-06,Bookshelf,Furniture,East,Online,Kavin,1,10734.84,0.0,10734.84,8295.54,2439.3
+ORD-00423,2025-06-20,Wireless Headphones,Electronics,South,Retail Store,Diya,6,2511.51,0.0,15069.06,9749.65,5319.41
+ORD-00424,2025-09-29,USB-C Hub,Electronics,West,Retail Store,Meera,4,9457.57,0.15,32155.74,24252.99,7902.75
+ORD-00425,2025-08-20,Storage Box,Home & Kitchen,East,Retail Store,Kavin,2,5590.56,0.0,11181.12,6023.62,5157.5
+ORD-00426,2025-04-11,Smart Watch,Electronics,North,Distributor,Diya,2,6744.47,0.05,12814.49,10344.08,2470.41
+ORD-00427,2025-07-31,Storage Box,Home & Kitchen,South,Online,Kavin,4,2893.23,0.15,9836.98,8308.48,1528.5
+ORD-00428,2025-07-05,Table Lamp,Furniture,Central,Retail Store,Kavin,2,4754.92,0.15,8083.36,5389.52,2693.84
+ORD-00429,2025-12-20,Office Chair,Furniture,West,Distributor,Meera,2,16263.0,0.0,32526.0,25314.45,7211.55
+ORD-00430,2025-03-13,Wireless Headphones,Electronics,North,Online,Kavin,2,7406.8,0.1,13332.24,9479.4,3852.84
+ORD-00431,2025-10-27,Denim Jeans,Clothing,Central,Online,Meera,2,827.63,0.0,1655.26,1261.3,393.96
+ORD-00432,2025-01-10,Cookware Set,Home & Kitchen,South,Distributor,Ishaan,2,6092.23,0.1,10966.01,8968.86,1997.15
+ORD-00433,2025-08-04,Backpack,Clothing,West,Online,Nila,1,2614.05,0.1,2352.65,1913.53,439.12
+ORD-00434,2025-12-10,Mixer Grinder,Home & Kitchen,North,Retail Store,Kavin,3,363.94,0.0,1091.82,691.54,400.28
+ORD-00435,2025-11-23,Wireless Headphones,Electronics,East,Retail Store,Kavin,6,3424.11,0.15,17462.96,13063.85,4399.11
+ORD-00436,2025-07-23,Wireless Headphones,Electronics,West,Retail Store,Kavin,6,1381.87,0.0,8291.22,5189.04,3102.18
+ORD-00437,2025-09-17,Cotton Shirt,Clothing,West,Distributor,Ishaan,8,796.15,0.1,5732.28,3337.38,2394.9
+ORD-00438,2025-01-14,Smart Watch,Electronics,East,Online,Aarav,4,2655.09,0.0,10620.36,7953.43,2666.93
+ORD-00439,2025-12-16,Bookshelf,Furniture,South,Online,Meera,3,15345.93,0.0,46037.79,32044.24,13993.55
+ORD-00440,2025-07-16,Cotton Shirt,Clothing,East,Distributor,Kavin,3,2144.21,0.1,5789.37,3390.66,2398.71
+ORD-00441,2025-09-06,Backpack,Clothing,North,Distributor,Aarav,5,2801.29,0.05,13306.13,10399.89,2906.24
+ORD-00442,2025-06-29,Smart Watch,Electronics,West,Distributor,Meera,6,2487.31,0.0,14923.86,7173.46,7750.4
+ORD-00443,2025-04-15,Smart Watch,Electronics,West,Online,Aarav,5,3358.49,0.0,16792.45,9253.62,7538.83
+ORD-00444,2025-12-17,Water Bottle,Home & Kitchen,Central,Retail Store,Diya,7,5429.61,0.0,38007.27,21622.95,16384.32
+ORD-00445,2025-06-16,Wireless Headphones,Electronics,Central,Distributor,Aarav,2,11014.26,0.05,20927.09,14239.58,6687.51
+ORD-00446,2025-02-17,Storage Box,Home & Kitchen,West,Distributor,Kavin,5,1181.11,0.1,5314.99,2914.29,2400.7
+ORD-00447,2025-09-24,Study Desk,Furniture,South,Distributor,Diya,3,4138.6,0.1,11174.22,9654.14,1520.08
+ORD-00448,2025-02-04,USB-C Hub,Electronics,West,Retail Store,Nila,1,1253.59,0.0,1253.59,913.3,340.29
+ORD-00449,2025-06-13,Denim Jeans,Clothing,West,Distributor,Meera,7,1476.84,0.0,10337.88,5856.57,4481.31
+ORD-00450,2025-12-31,Cookware Set,Home & Kitchen,Central,Online,Kavin,2,3243.24,0.05,6162.16,4779.62,1382.54
+ORD-00451,2025-06-12,Office Chair,Furniture,West,Online,Diya,7,3394.84,0.0,23763.88,16798.5,6965.38
+ORD-00452,2025-10-02,Bookshelf,Furniture,Central,Distributor,Diya,7,3119.62,0.0,21837.34,15481.72,6355.62
+ORD-00453,2025-09-25,Office Chair,Furniture,West,Distributor,Meera,8,13520.19,0.1,97345.37,59522.36,37823.01
+ORD-00454,2025-09-04,USB-C Hub,Electronics,West,Online,Ishaan,5,6192.58,0.15,26318.47,16175.93,10142.54
+ORD-00455,2025-12-03,Wireless Headphones,Electronics,Central,Retail Store,Diya,4,6326.88,0.0,25307.52,17657.37,7650.15
+ORD-00456,2025-03-22,Cotton Shirt,Clothing,North,Retail Store,Kavin,2,3433.64,0.1,6180.55,3346.73,2833.82
+ORD-00457,2025-08-25,USB-C Hub,Electronics,South,Distributor,Meera,1,9911.5,0.0,9911.5,6404.1,3507.4
+ORD-00458,2025-07-02,Water Bottle,Home & Kitchen,North,Retail Store,Aarav,7,5383.59,0.0,37685.13,23619.86,14065.27
+ORD-00459,2025-09-06,Cookware Set,Home & Kitchen,Central,Online,Nila,8,3410.99,0.15,23194.73,18368.25,4826.48
+ORD-00460,2025-11-07,Office Chair,Furniture,West,Online,Ishaan,8,4750.51,0.0,38004.08,22021.05,15983.03
+ORD-00461,2025-06-15,Cookware Set,Home & Kitchen,Central,Online,Nila,6,5607.24,0.0,33643.44,17222.55,16420.89
+ORD-00462,2025-02-25,USB-C Hub,Electronics,West,Retail Store,Meera,1,6030.61,0.05,5729.08,3702.67,2026.41
+ORD-00463,2025-04-14,Mixer Grinder,Home & Kitchen,West,Online,Diya,7,5559.14,0.0,38913.98,20956.85,17957.13
+ORD-00464,2025-05-14,Study Desk,Furniture,South,Distributor,Diya,5,12095.01,0.1,54427.55,32218.38,22209.17
+ORD-00465,2025-07-19,Wireless Headphones,Electronics,East,Distributor,Ishaan,1,1236.34,0.0,1236.34,708.42,527.92
+ORD-00466,2025-03-15,Storage Box,Home & Kitchen,North,Retail Store,Aarav,4,5763.03,0.0,23052.12,15036.65,8015.47
+ORD-00467,2025-04-16,Cookware Set,Home & Kitchen,East,Distributor,Diya,4,5318.12,0.0,21272.48,15794.16,5478.32
+ORD-00468,2025-09-08,Wireless Headphones,Electronics,North,Distributor,Nila,8,3949.95,0.0,31599.6,15902.99,15696.61
+ORD-00469,2025-09-19,USB-C Hub,Electronics,West,Distributor,Kavin,3,9056.1,0.05,25809.89,20022.29,5787.6
+ORD-00470,2025-01-02,Smart Watch,Electronics,West,Distributor,Kavin,4,10370.7,0.05,39408.66,26444.17,12964.49
+ORD-00471,2025-06-24,Table Lamp,Furniture,South,Online,Ishaan,7,3449.34,0.05,22938.11,12802.05,10136.06
+ORD-00472,2025-06-21,USB-C Hub,Electronics,West,Retail Store,Aarav,3,10893.23,0.1,29411.72,20653.02,8758.7
+ORD-00473,2025-06-02,Denim Jeans,Clothing,South,Distributor,Ishaan,6,1713.75,0.0,10282.5,6802.42,3480.08
+ORD-00474,2025-02-28,Water Bottle,Home & Kitchen,South,Online,Meera,1,4511.25,0.0,4511.25,2342.97,2168.28
+ORD-00475,2025-08-03,Wireless Headphones,Electronics,West,Distributor,Aarav,4,4002.36,0.1,14408.5,11857.64,2550.86
+ORD-00476,2025-12-02,Office Chair,Furniture,South,Distributor,Nila,1,16725.29,0.2,13380.23,8355.36,5024.87
+ORD-00477,2025-04-28,Bookshelf,Furniture,Central,Retail Store,Kavin,4,8565.24,0.1,30834.86,18648.36,12186.5
+ORD-00478,2025-01-17,Bookshelf,Furniture,North,Distributor,Meera,6,1301.78,0.0,7810.68,4395.07,3415.61
+ORD-00479,2025-07-21,Water Bottle,Home & Kitchen,Central,Online,Kavin,8,2243.12,0.1,16150.46,9350.21,6800.25
+ORD-00480,2025-06-15,Smart Watch,Electronics,South,Retail Store,Kavin,7,11500.28,0.05,76476.86,58991.42,17485.44
+ORD-00481,2025-07-26,Smart Watch,Electronics,North,Retail Store,Meera,4,5981.46,0.1,21533.26,14615.67,6917.59
+ORD-00482,2025-03-07,Running Shoes,Clothing,East,Distributor,Meera,7,366.85,0.05,2439.55,1649.06,790.49
+ORD-00483,2025-05-11,Bluetooth Speaker,Electronics,West,Distributor,Nila,4,8685.16,0.05,33003.61,24875.86,8127.75
+ORD-00484,2025-03-09,Bluetooth Speaker,Electronics,West,Distributor,Aarav,1,9089.64,0.0,9089.64,4698.36,4391.28
+ORD-00485,2025-01-06,Table Lamp,Furniture,South,Distributor,Kavin,6,7833.33,0.1,42299.98,24486.11,17813.87
+ORD-00486,2025-01-13,Cotton Shirt,Clothing,Central,Retail Store,Diya,1,4288.21,0.1,3859.39,2088.26,1771.13
+ORD-00487,2025-10-22,Cookware Set,Home & Kitchen,South,Distributor,Meera,3,2083.59,0.0,6250.77,3830.21,2420.56
+ORD-00488,2025-05-08,Smart Watch,Electronics,West,Distributor,Ishaan,5,7346.08,0.1,33057.36,21900.51,11156.85
+ORD-00489,2025-08-07,Cotton Shirt,Clothing,West,Retail Store,Nila,7,3850.92,0.1,24260.8,16124.01,8136.79
+ORD-00490,2025-04-28,Wireless Headphones,Electronics,East,Distributor,Kavin,4,3809.61,0.05,14476.52,11377.57,3098.95
+ORD-00491,2025-09-17,Smart Watch,Electronics,North,Retail Store,Diya,8,10637.89,0.0,85103.12,58274.09,26829.03
+ORD-00492,2025-10-19,Office Chair,Furniture,South,Online,Ishaan,1,6642.86,0.1,5978.57,5022.8,955.77
+ORD-00493,2025-12-28,Smart Watch,Electronics,South,Retail Store,Diya,6,10653.5,0.05,60724.95,44425.07,16299.88
+ORD-00494,2025-07-13,Backpack,Clothing,West,Retail Store,Diya,6,945.69,0.1,5106.73,3798.84,1307.89
+ORD-00495,2025-05-26,USB-C Hub,Electronics,East,Retail Store,Kavin,2,11818.79,0.1,21273.82,15995.04,5278.78
+ORD-00496,2025-07-31,Cotton Shirt,Clothing,South,Distributor,Kavin,5,1294.07,0.0,6470.35,3806.32,2664.03
+ORD-00497,2025-03-23,Wireless Headphones,Electronics,East,Retail Store,Meera,1,3529.4,0.0,3529.4,1727.1,1802.3
+ORD-00498,2025-07-29,Bluetooth Speaker,Electronics,South,Online,Nila,2,10575.42,0.0,21150.84,15304.0,5846.84
+ORD-00499,2025-02-09,USB-C Hub,Electronics,South,Online,Aarav,6,2598.98,0.0,15593.88,11786.15,3807.73
+ORD-00500,2025-06-15,Mixer Grinder,Home & Kitchen,West,Retail Store,Meera,3,1302.44,0.05,3711.95,2289.52,1422.43
+ORD-00501,2025-05-04,Cotton Shirt,Clothing,West,Distributor,Ishaan,3,2146.27,0.1,5794.93,4446.41,1348.52
+ORD-00502,2025-03-16,Office Chair,Furniture,South,Distributor,Ishaan,1,4509.04,0.05,4283.59,2977.12,1306.47
+ORD-00503,2025-08-06,Storage Box,Home & Kitchen,Central,Retail Store,Aarav,5,2968.03,0.0,14840.15,9758.9,5081.25
+ORD-00504,2025-02-10,Mixer Grinder,Home & Kitchen,North,Distributor,Kavin,1,5848.32,0.0,5848.32,4359.07,1489.25
+ORD-00505,2025-02-17,Wireless Headphones,Electronics,South,Retail Store,Nila,2,5257.05,0.15,8936.99,5548.66,3388.33
+ORD-00506,2025-10-22,Office Chair,Furniture,East,Retail Store,Aarav,4,14922.58,0.05,56705.8,39442.9,17262.9
+ORD-00507,2025-07-23,Wireless Headphones,Electronics,South,Online,Meera,8,2423.04,0.05,18415.1,10910.93,7504.17
+ORD-00508,2025-05-18,Study Desk,Furniture,East,Distributor,Kavin,2,17736.48,0.0,35472.96,20751.67,14721.29
+ORD-00509,2025-11-04,Cotton Shirt,Clothing,East,Distributor,Diya,4,2037.13,0.05,7741.09,6202.72,1538.37
+ORD-00510,2025-10-26,Denim Jeans,Clothing,South,Distributor,Nila,7,2633.58,0.1,16591.55,13427.68,3163.87
+ORD-00511,2025-03-26,Bluetooth Speaker,Electronics,North,Distributor,Nila,6,7681.32,0.0,46087.92,29173.5,16914.42
+ORD-00512,2025-05-08,Cotton Shirt,Clothing,West,Retail Store,Meera,7,4190.84,0.1,26402.29,14554.48,11847.81
+ORD-00513,2025-09-12,Bluetooth Speaker,Electronics,East,Retail Store,Nila,1,7008.14,0.0,7008.14,5291.21,1716.93
+ORD-00514,2025-03-07,Smart Watch,Electronics,South,Retail Store,Nila,6,6150.83,0.0,36904.98,20231.95,16673.03
+ORD-00515,2025-09-18,Running Shoes,Clothing,South,Distributor,Diya,5,3806.77,0.05,18082.16,14242.78,3839.38
+ORD-00516,2025-01-19,Bluetooth Speaker,Electronics,East,Online,Diya,8,3234.12,0.1,23285.66,15952.47,7333.19
+ORD-00517,2025-12-24,Storage Box,Home & Kitchen,North,Distributor,Diya,5,2539.83,0.1,11429.24,6568.57,4860.67
+ORD-00518,2025-08-22,Running Shoes,Clothing,Central,Distributor,Meera,6,503.68,0.0,3022.08,1907.73,1114.35
+ORD-00519,2025-06-12,Bookshelf,Furniture,North,Online,Meera,5,2112.09,0.05,10032.43,7904.24,2128.19
+ORD-00520,2025-09-29,Running Shoes,Clothing,North,Online,Meera,6,4391.73,0.0,26350.38,18603.18,7747.2
+ORD-00521,2025-12-29,Smart Watch,Electronics,North,Distributor,Aarav,7,5942.78,0.15,35359.54,20878.29,14481.25
+ORD-00522,2025-11-25,Smart Watch,Electronics,Central,Online,Aarav,2,11003.04,0.0,22006.08,12496.24,9509.84
+ORD-00523,2025-06-30,Cotton Shirt,Clothing,North,Online,Diya,7,2157.59,0.0,15103.13,8123.86,6979.27
+ORD-00524,2025-12-22,Storage Box,Home & Kitchen,East,Retail Store,Meera,2,1400.88,0.0,2801.76,1712.67,1089.09
+ORD-00525,2025-04-10,Wireless Headphones,Electronics,South,Distributor,Kavin,1,3726.54,0.0,3726.54,1903.82,1822.72
+ORD-00526,2025-02-03,Smart Watch,Electronics,South,Retail Store,Diya,4,9805.18,0.05,37259.68,23845.83,13413.85
+ORD-00527,2025-12-28,Running Shoes,Clothing,North,Online,Ishaan,4,508.9,0.15,1730.26,1537.06,193.2
+ORD-00528,2025-06-22,Storage Box,Home & Kitchen,Central,Retail Store,Kavin,5,3858.37,0.1,17362.67,10289.03,7073.64
+ORD-00529,2025-10-05,USB-C Hub,Electronics,Central,Retail Store,Meera,8,5037.81,0.1,36272.23,23058.64,13213.59
+ORD-00530,2025-09-28,Study Desk,Furniture,Central,Distributor,Aarav,5,14008.35,0.0,70041.75,39131.44,30910.31
+ORD-00531,2025-09-28,Running Shoes,Clothing,West,Distributor,Diya,7,2955.36,0.0,20687.52,11071.55,9615.97
+ORD-00532,2025-05-19,Smart Watch,Electronics,South,Distributor,Diya,8,7947.92,0.15,54045.86,38281.37,15764.49
+ORD-00533,2025-06-30,Cotton Shirt,Clothing,Central,Online,Ishaan,7,914.84,0.15,5443.3,3914.89,1528.41
+ORD-00534,2025-08-02,Backpack,Clothing,South,Online,Diya,3,3557.53,0.1,9605.33,7778.49,1826.84
+ORD-00535,2025-11-16,Smart Watch,Electronics,Central,Distributor,Diya,5,7323.21,0.1,32954.45,24893.55,8060.9
+ORD-00536,2025-06-23,Backpack,Clothing,West,Online,Kavin,5,4198.89,0.05,19944.73,12368.25,7576.48
+ORD-00537,2025-06-01,Bluetooth Speaker,Electronics,North,Online,Diya,7,10882.08,0.1,68557.1,55490.69,13066.41
+ORD-00538,2025-08-06,Mixer Grinder,Home & Kitchen,North,Retail Store,Kavin,7,1847.67,0.1,11640.32,7047.82,4592.5
+ORD-00539,2025-03-15,Cotton Shirt,Clothing,West,Online,Nila,8,3572.24,0.0,28577.92,17622.84,10955.08
+ORD-00540,2025-03-19,Bookshelf,Furniture,Central,Online,Aarav,7,8486.75,0.0,59407.25,40774.23,18633.02
+ORD-00541,2025-07-08,Bluetooth Speaker,Electronics,South,Retail Store,Kavin,5,2441.24,0.0,12206.2,6688.41,5517.79
+ORD-00542,2025-11-24,Denim Jeans,Clothing,South,Online,Ishaan,6,2267.89,0.2,10885.87,7134.68,3751.19
+ORD-00543,2025-12-25,Study Desk,Furniture,West,Online,Meera,7,16865.53,0.15,100349.9,89530.0,10819.9
+ORD-00544,2025-01-09,Study Desk,Furniture,West,Distributor,Aarav,7,13492.1,0.0,94444.7,72078.71,22365.99
+ORD-00545,2025-01-27,Mixer Grinder,Home & Kitchen,Central,Retail Store,Ishaan,2,5416.55,0.05,10291.44,6946.4,3345.04
+ORD-00546,2025-01-24,Cotton Shirt,Clothing,West,Online,Aarav,5,2527.68,0.1,11374.56,6794.11,4580.45
+ORD-00547,2025-08-22,Bluetooth Speaker,Electronics,North,Distributor,Aarav,1,9087.37,0.0,9087.37,5775.15,3312.22
+ORD-00548,2025-05-16,Bluetooth Speaker,Electronics,Central,Retail Store,Nila,5,3126.58,0.05,14851.25,10191.54,4659.71
+ORD-00549,2025-10-05,Wireless Headphones,Electronics,South,Retail Store,Kavin,4,4900.95,0.0,19603.8,11833.47,7770.33
+ORD-00550,2025-07-02,Denim Jeans,Clothing,South,Retail Store,Diya,8,1352.14,0.0,10817.12,5268.57,5548.55
+ORD-00551,2025-11-06,Office Chair,Furniture,North,Online,Meera,5,15898.3,0.05,75516.93,56899.22,18617.71
+ORD-00552,2025-06-15,Office Chair,Furniture,East,Retail Store,Meera,1,3050.7,0.0,3050.7,1597.57,1453.13
+ORD-00553,2025-08-20,Smart Watch,Electronics,East,Distributor,Kavin,2,8343.44,0.0,16686.88,12788.33,3898.55
+ORD-00554,2025-09-24,Water Bottle,Home & Kitchen,East,Distributor,Aarav,7,2111.72,0.1,13303.84,8733.48,4570.36
+ORD-00555,2025-02-03,Backpack,Clothing,East,Online,Ishaan,1,1518.2,0.1,1366.38,1034.31,332.07
+ORD-00556,2025-11-21,Smart Watch,Electronics,South,Online,Aarav,3,2772.29,0.0,8316.87,5664.7,2652.17
+ORD-00557,2025-04-05,Table Lamp,Furniture,North,Retail Store,Nila,6,16870.13,0.0,101220.78,54480.11,46740.67
+ORD-00558,2025-01-23,Wireless Headphones,Electronics,East,Distributor,Kavin,6,10462.54,0.1,56497.72,46152.81,10344.91
+ORD-00559,2025-06-20,Bookshelf,Furniture,South,Distributor,Meera,5,13240.78,0.0,66203.9,41500.49,24703.41
+ORD-00560,2025-05-31,Water Bottle,Home & Kitchen,East,Retail Store,Ishaan,3,5970.38,0.05,17015.58,11684.16,5331.42
+ORD-00561,2025-12-25,Bluetooth Speaker,Electronics,Central,Online,Kavin,3,10996.62,0.1,29690.87,20082.43,9608.44
+ORD-00562,2025-08-09,Cotton Shirt,Clothing,South,Distributor,Aarav,7,1252.73,0.15,7453.74,5802.32,1651.42
+ORD-00563,2025-08-19,Smart Watch,Electronics,West,Retail Store,Diya,5,7683.12,0.1,34574.04,19119.16,15454.88
+ORD-00564,2025-03-28,Smart Watch,Electronics,East,Online,Meera,8,1596.65,0.1,11495.88,6315.49,5180.39
+ORD-00565,2025-03-03,Water Bottle,Home & Kitchen,West,Online,Diya,6,3877.54,0.0,23265.24,14200.67,9064.57
+ORD-00566,2025-12-26,Table Lamp,Furniture,East,Distributor,Kavin,6,6050.85,0.1,32674.59,18877.87,13796.72
+ORD-00567,2025-09-28,Smart Watch,Electronics,East,Distributor,Kavin,3,2256.52,0.15,5754.13,4584.01,1170.12
+ORD-00568,2025-12-20,Cookware Set,Home & Kitchen,South,Retail Store,Ishaan,6,1280.72,0.1,6915.89,5427.66,1488.23
+ORD-00569,2025-11-03,Table Lamp,Furniture,North,Online,Nila,7,8265.54,0.0,57858.78,41125.96,16732.82
+ORD-00570,2025-04-02,Bluetooth Speaker,Electronics,East,Retail Store,Aarav,2,10382.78,0.15,17650.73,15288.16,2362.57
+ORD-00571,2025-05-07,USB-C Hub,Electronics,North,Retail Store,Meera,7,9296.33,0.15,55313.16,32360.61,22952.55
+ORD-00572,2025-07-18,Backpack,Clothing,Central,Distributor,Aarav,3,1132.85,0.2,2718.84,1731.57,987.27
+ORD-00573,2025-09-26,USB-C Hub,Electronics,North,Online,Diya,3,10754.74,0.0,32264.22,24259.27,8004.95
+ORD-00574,2025-02-25,Water Bottle,Home & Kitchen,West,Online,Ishaan,2,4079.64,0.1,7343.35,6153.88,1189.47
+ORD-00575,2025-03-28,Running Shoes,Clothing,West,Online,Nila,7,584.09,0.2,3270.9,3150.68,120.22
+ORD-00576,2025-03-26,Office Chair,Furniture,West,Online,Aarav,3,2643.27,0.05,7533.32,4376.51,3156.81
+ORD-00577,2025-09-06,Mixer Grinder,Home & Kitchen,West,Distributor,Kavin,3,2490.05,0.1,6723.14,4373.53,2349.61
+ORD-00578,2025-10-25,Storage Box,Home & Kitchen,South,Distributor,Aarav,7,4673.91,0.05,31081.5,22809.84,8271.66
+ORD-00579,2025-05-20,Storage Box,Home & Kitchen,East,Distributor,Ishaan,2,5745.16,0.15,9766.77,8313.62,1453.15
+ORD-00580,2025-10-04,Backpack,Clothing,North,Retail Store,Ishaan,3,2926.95,0.15,7463.72,5952.34,1511.38
+ORD-00581,2025-11-22,Denim Jeans,Clothing,West,Retail Store,Kavin,6,3352.98,0.15,17100.2,10034.11,7066.09
+ORD-00582,2025-10-25,Bluetooth Speaker,Electronics,West,Online,Ishaan,6,8825.25,0.0,52951.5,30988.29,21963.21
+ORD-00583,2025-07-04,Cookware Set,Home & Kitchen,West,Retail Store,Kavin,4,4542.03,0.0,18168.12,11584.29,6583.83
+ORD-00584,2025-05-23,Bluetooth Speaker,Electronics,South,Online,Diya,7,8117.68,0.05,53982.57,35344.85,18637.72
+ORD-00585,2025-04-10,Study Desk,Furniture,South,Distributor,Kavin,5,8966.23,0.0,44831.15,22865.3,21965.85
+ORD-00586,2025-09-06,Storage Box,Home & Kitchen,North,Distributor,Diya,1,3883.79,0.05,3689.6,2510.23,1179.37
+ORD-00587,2025-06-21,Bluetooth Speaker,Electronics,West,Online,Diya,3,9025.66,0.1,24369.28,14039.12,10330.16
+ORD-00588,2025-08-10,Bluetooth Speaker,Electronics,North,Distributor,Diya,5,2535.65,0.0,12678.25,8795.52,3882.73
+ORD-00589,2025-03-16,Smart Watch,Electronics,West,Distributor,Aarav,4,11549.91,0.0,46199.64,33856.42,12343.22
+ORD-00590,2025-02-12,Backpack,Clothing,East,Distributor,Aarav,3,3564.04,0.15,9088.3,6829.62,2258.68
+ORD-00591,2025-03-17,USB-C Hub,Electronics,North,Distributor,Aarav,6,9735.63,0.1,52572.4,33159.78,19412.62
+ORD-00592,2025-09-20,USB-C Hub,Electronics,East,Online,Diya,5,3852.77,0.1,17337.47,14267.59,3069.88
+ORD-00593,2025-07-14,Smart Watch,Electronics,West,Online,Aarav,2,4186.24,0.15,7116.61,6222.73,893.88
+ORD-00594,2025-02-11,USB-C Hub,Electronics,South,Distributor,Nila,7,3592.56,0.05,23890.52,17017.14,6873.38
+ORD-00595,2025-03-25,Running Shoes,Clothing,North,Distributor,Meera,7,1409.6,0.1,8880.48,5826.69,3053.79
+ORD-00596,2025-11-28,Study Desk,Furniture,East,Online,Diya,5,8427.81,0.0,42139.05,28672.12,13466.93
+ORD-00597,2025-11-10,Wireless Headphones,Electronics,East,Retail Store,Kavin,8,4276.5,0.0,34212.0,22794.06,11417.94
+ORD-00598,2025-04-19,Smart Watch,Electronics,East,Online,Meera,6,11948.58,0.0,71691.48,37858.96,33832.52
+ORD-00599,2025-11-27,Bookshelf,Furniture,Central,Distributor,Ishaan,3,12407.19,0.05,35360.49,28474.89,6885.6
+ORD-00600,2025-08-24,Cotton Shirt,Clothing,Central,Retail Store,Kavin,6,1880.38,0.15,9589.94,8330.51,1259.43
+ORD-00601,2025-07-05,Smart Watch,Electronics,East,Online,Nila,5,2552.0,0.15,10846.0,9121.49,1724.51
+ORD-00602,2025-05-22,Backpack,Clothing,North,Distributor,Nila,8,546.4,0.15,3715.52,3073.63,641.89
+ORD-00603,2025-06-19,Storage Box,Home & Kitchen,North,Online,Diya,6,1198.04,0.0,7188.24,5442.52,1745.72
+ORD-00604,2025-06-04,Study Desk,Furniture,North,Distributor,Ishaan,3,17900.72,0.0,53702.16,29323.02,24379.14
+ORD-00605,2025-05-28,Smart Watch,Electronics,West,Retail Store,Meera,7,11962.67,0.0,83738.69,46880.98,36857.71
+ORD-00606,2025-09-19,Denim Jeans,Clothing,Central,Online,Nila,1,460.55,0.1,414.5,332.73,81.77
+ORD-00607,2025-09-28,Bookshelf,Furniture,North,Retail Store,Aarav,3,6784.57,0.0,20353.71,11533.23,8820.48
+ORD-00608,2025-05-02,USB-C Hub,Electronics,North,Online,Nila,4,2849.48,0.05,10828.02,5705.84,5122.18
+ORD-00609,2025-01-25,Wireless Headphones,Electronics,East,Online,Kavin,1,1732.84,0.0,1732.84,1013.0,719.84
+ORD-00610,2025-09-07,Wireless Headphones,Electronics,West,Retail Store,Aarav,1,7598.08,0.05,7218.18,5102.14,2116.04
+ORD-00611,2025-07-15,Bluetooth Speaker,Electronics,Central,Distributor,Meera,5,10153.81,0.0,50769.05,29969.69,20799.36
+ORD-00612,2025-08-14,Office Chair,Furniture,South,Retail Store,Aarav,4,8114.64,0.0,32458.56,23985.11,8473.45
+ORD-00613,2025-03-25,Office Chair,Furniture,West,Online,Aarav,2,2314.06,0.0,4628.12,2964.04,1664.08
+ORD-00614,2025-02-07,Denim Jeans,Clothing,West,Online,Ishaan,3,1337.02,0.0,4011.06,2145.73,1865.33
+ORD-00615,2025-09-10,Wireless Headphones,Electronics,North,Distributor,Kavin,7,7969.92,0.0,55789.44,42150.43,13639.01
+ORD-00616,2025-10-07,Backpack,Clothing,South,Online,Nila,2,707.53,0.0,1415.06,680.9,734.16
+ORD-00617,2025-02-25,Running Shoes,Clothing,South,Online,Kavin,8,3040.0,0.05,23104.0,14195.81,8908.19
+ORD-00618,2025-08-30,Table Lamp,Furniture,South,Distributor,Ishaan,5,8349.14,0.05,39658.41,24690.52,14967.89
+ORD-00619,2025-01-09,Office Chair,Furniture,Central,Distributor,Meera,4,4533.47,0.0,18133.88,12092.8,6041.08
+ORD-00620,2025-01-18,USB-C Hub,Electronics,North,Distributor,Nila,8,6242.86,0.0,49942.88,30863.93,19078.95
+ORD-00621,2025-01-19,Bookshelf,Furniture,East,Online,Nila,3,3672.35,0.0,11017.05,5391.94,5625.11
+ORD-00622,2025-07-09,Cotton Shirt,Clothing,South,Retail Store,Ishaan,3,952.68,0.1,2572.24,1539.48,1032.76
+ORD-00623,2025-05-28,Smart Watch,Electronics,East,Retail Store,Ishaan,3,2434.48,0.0,7303.44,4496.54,2806.9
+ORD-00624,2025-06-18,Table Lamp,Furniture,Central,Retail Store,Meera,8,7114.99,0.1,51227.93,41634.08,9593.85
+ORD-00625,2025-12-19,Bluetooth Speaker,Electronics,North,Online,Ishaan,4,9666.91,0.2,30934.11,25709.23,5224.88
+ORD-00626,2025-03-05,USB-C Hub,Electronics,East,Distributor,Diya,4,4798.59,0.0,19194.36,11989.91,7204.45
+ORD-00627,2025-02-04,USB-C Hub,Electronics,North,Online,Aarav,6,8689.61,0.15,44317.01,25610.04,18706.97
+ORD-00628,2025-10-25,Smart Watch,Electronics,East,Retail Store,Aarav,5,1089.15,0.1,4901.18,3839.13,1062.05
+ORD-00629,2025-05-23,USB-C Hub,Electronics,South,Retail Store,Nila,7,1770.36,0.2,9914.02,7192.02,2722.0
+ORD-00630,2025-07-02,Cookware Set,Home & Kitchen,Central,Retail Store,Nila,7,5278.09,0.1,33251.97,20825.27,12426.7
+ORD-00631,2025-10-26,Office Chair,Furniture,East,Online,Kavin,7,13338.48,0.15,79363.96,54604.17,24759.79
+ORD-00632,2025-11-10,Mixer Grinder,Home & Kitchen,Central,Retail Store,Meera,1,3571.87,0.1,3214.68,2238.21,976.47
+ORD-00633,2025-12-26,Office Chair,Furniture,Central,Online,Diya,6,11239.26,0.1,60692.0,40523.01,20168.99
+ORD-00634,2025-06-14,Water Bottle,Home & Kitchen,East,Retail Store,Kavin,3,2921.4,0.0,8764.2,4603.62,4160.58
+ORD-00635,2025-07-12,Storage Box,Home & Kitchen,Central,Distributor,Kavin,1,6216.91,0.1,5595.22,3907.05,1688.17
+ORD-00636,2025-11-29,Storage Box,Home & Kitchen,West,Distributor,Ishaan,1,2301.11,0.15,1955.94,1455.2,500.74
+ORD-00637,2025-07-26,Denim Jeans,Clothing,East,Online,Kavin,8,1807.85,0.0,14462.8,9343.25,5119.55
+ORD-00638,2025-06-17,USB-C Hub,Electronics,Central,Distributor,Ishaan,3,8682.76,0.15,22141.04,14780.24,7360.8
+ORD-00639,2025-07-07,Cookware Set,Home & Kitchen,West,Retail Store,Diya,3,1973.24,0.0,5919.72,4575.19,1344.53
+ORD-00640,2025-06-02,Cotton Shirt,Clothing,South,Retail Store,Kavin,8,3487.74,0.0,27901.92,18054.22,9847.7
+ORD-00641,2025-11-17,Wireless Headphones,Electronics,North,Online,Diya,1,6675.9,0.0,6675.9,4504.42,2171.48
+ORD-00642,2025-06-03,Cotton Shirt,Clothing,East,Retail Store,Kavin,5,961.43,0.0,4807.15,3573.68,1233.47
+ORD-00643,2025-02-13,Study Desk,Furniture,West,Distributor,Aarav,6,2546.47,0.05,14514.88,9473.05,5041.83
+ORD-00644,2025-12-05,Study Desk,Furniture,North,Online,Meera,3,11265.65,0.0,33796.95,24884.67,8912.28
+ORD-00645,2025-09-30,Water Bottle,Home & Kitchen,Central,Retail Store,Kavin,6,4563.1,0.05,26009.67,18757.46,7252.21
+ORD-00646,2025-02-11,Smart Watch,Electronics,East,Online,Kavin,8,3863.75,0.1,27819.0,19570.09,8248.91
+ORD-00647,2025-12-03,Cotton Shirt,Clothing,West,Distributor,Nila,3,3892.31,0.1,10509.24,8946.75,1562.49
+ORD-00648,2025-10-19,Denim Jeans,Clothing,Central,Retail Store,Ishaan,7,490.81,0.05,3263.89,1903.51,1360.38
+ORD-00649,2025-09-11,Table Lamp,Furniture,Central,Online,Nila,8,17563.44,0.1,126456.77,68309.54,58147.23
+ORD-00650,2025-05-13,Denim Jeans,Clothing,Central,Online,Meera,3,351.43,0.05,1001.58,624.38,377.2
+ORD-00651,2025-09-03,Table Lamp,Furniture,East,Distributor,Meera,3,14186.32,0.0,42558.96,27945.39,14613.57
+ORD-00652,2025-10-05,USB-C Hub,Electronics,North,Retail Store,Diya,7,9223.6,0.1,58108.68,35070.61,23038.07
+ORD-00653,2025-01-24,Table Lamp,Furniture,North,Online,Aarav,3,6952.91,0.0,20858.73,13221.86,7636.87
+ORD-00654,2025-04-17,Water Bottle,Home & Kitchen,West,Distributor,Kavin,3,1018.4,0.1,2749.68,1929.96,819.72
+ORD-00655,2025-04-10,USB-C Hub,Electronics,Central,Distributor,Diya,2,6601.51,0.1,11882.72,9195.72,2687.0
+ORD-00656,2025-04-18,USB-C Hub,Electronics,Central,Retail Store,Diya,1,1679.7,0.0,1679.7,1247.4,432.3
+ORD-00657,2025-02-17,Study Desk,Furniture,North,Distributor,Nila,1,8561.4,0.05,8133.33,5693.1,2440.23
+ORD-00658,2025-04-18,Bookshelf,Furniture,West,Online,Nila,8,8476.44,0.1,61030.37,52260.56,8769.81
+ORD-00659,2025-05-09,Backpack,Clothing,West,Online,Meera,5,1380.68,0.2,5522.72,5102.68,420.04
+ORD-00660,2025-09-04,Denim Jeans,Clothing,East,Online,Ishaan,4,1766.15,0.0,7064.6,3588.84,3475.76
+ORD-00661,2025-07-20,Wireless Headphones,Electronics,South,Online,Aarav,8,2590.46,0.0,20723.68,10622.49,10101.19
+ORD-00662,2025-07-02,Bluetooth Speaker,Electronics,East,Online,Diya,4,2050.1,0.15,6970.34,4538.64,2431.7
+ORD-00663,2025-08-01,USB-C Hub,Electronics,North,Retail Store,Kavin,2,5592.63,0.1,10066.73,6045.37,4021.36
+ORD-00664,2025-08-30,Bluetooth Speaker,Electronics,Central,Online,Ishaan,6,7289.43,0.1,39362.92,31410.07,7952.85
+ORD-00665,2025-08-26,Mixer Grinder,Home & Kitchen,South,Online,Diya,5,699.97,0.0,3499.85,2642.36,857.49
+ORD-00666,2025-09-28,Cookware Set,Home & Kitchen,West,Online,Ishaan,6,3998.62,0.2,19193.38,17187.99,2005.39
+ORD-00667,2025-06-02,Water Bottle,Home & Kitchen,North,Distributor,Nila,3,5288.88,0.05,15073.31,8531.26,6542.05
+ORD-00668,2025-01-05,Study Desk,Furniture,East,Online,Ishaan,6,12675.28,0.15,64643.93,37327.6,27316.33
+ORD-00669,2025-08-03,Cookware Set,Home & Kitchen,East,Retail Store,Ishaan,4,6138.33,0.15,20870.32,15895.47,4974.85
+ORD-00670,2025-08-03,Smart Watch,Electronics,Central,Retail Store,Meera,2,9963.27,0.0,19926.54,13879.57,6046.97
+ORD-00671,2025-11-30,Cotton Shirt,Clothing,Central,Retail Store,Aarav,4,2375.47,0.05,9026.79,6288.28,2738.51
+ORD-00672,2025-02-25,Mixer Grinder,Home & Kitchen,South,Retail Store,Ishaan,8,4874.34,0.15,33145.51,26031.49,7114.02
+ORD-00673,2025-11-03,Study Desk,Furniture,East,Online,Meera,4,8322.5,0.0,33290.0,23488.49,9801.51
+ORD-00674,2025-08-31,Backpack,Clothing,Central,Retail Store,Diya,7,4403.43,0.1,27741.61,22124.04,5617.57
+ORD-00675,2025-04-16,Bookshelf,Furniture,North,Online,Kavin,3,2793.68,0.05,7961.99,5168.08,2793.91
+ORD-00676,2025-03-10,Wireless Headphones,Electronics,West,Distributor,Diya,1,10991.74,0.15,9342.98,6640.09,2702.89
+ORD-00677,2025-12-20,Cotton Shirt,Clothing,Central,Online,Ishaan,5,3000.13,0.05,14250.62,10889.34,3361.28
+ORD-00678,2025-01-15,Denim Jeans,Clothing,East,Retail Store,Kavin,8,1917.72,0.05,14574.67,8997.54,5577.13
+ORD-00679,2025-04-12,Study Desk,Furniture,West,Online,Nila,5,12209.96,0.1,54944.82,43191.31,11753.51
+ORD-00680,2025-05-08,Study Desk,Furniture,West,Distributor,Aarav,1,11814.27,0.0,11814.27,7640.45,4173.82
+ORD-00681,2025-06-27,Denim Jeans,Clothing,East,Distributor,Kavin,3,3545.87,0.2,8510.09,6460.32,2049.77
+ORD-00682,2025-10-05,Wireless Headphones,Electronics,South,Online,Nila,1,1985.19,0.0,1985.19,1026.45,958.74
+ORD-00683,2025-05-15,Cookware Set,Home & Kitchen,East,Online,Kavin,3,343.6,0.15,876.18,686.5,189.68
+ORD-00684,2025-10-01,Denim Jeans,Clothing,South,Distributor,Nila,1,981.77,0.1,883.59,760.89,122.7
+ORD-00685,2025-09-23,Cookware Set,Home & Kitchen,West,Retail Store,Nila,1,1635.52,0.05,1553.74,884.07,669.67
+ORD-00686,2025-05-07,Table Lamp,Furniture,West,Online,Aarav,5,3543.75,0.0,17718.75,9647.97,8070.78
+ORD-00687,2025-05-02,Mixer Grinder,Home & Kitchen,North,Distributor,Meera,3,3485.04,0.0,10455.12,7052.72,3402.4
+ORD-00688,2025-07-11,Running Shoes,Clothing,East,Distributor,Aarav,3,2400.28,0.0,7200.84,4920.78,2280.06
+ORD-00689,2025-12-20,Cotton Shirt,Clothing,South,Retail Store,Meera,4,4319.57,0.0,17278.28,11448.31,5829.97
+ORD-00690,2025-04-12,Bookshelf,Furniture,North,Retail Store,Nila,8,3794.25,0.0,30354.0,20050.56,10303.44
+ORD-00691,2025-05-30,Study Desk,Furniture,West,Retail Store,Ishaan,6,9224.55,0.15,47045.2,42960.69,4084.51
+ORD-00692,2025-06-09,Running Shoes,Clothing,West,Distributor,Meera,5,4020.13,0.1,18090.59,11338.52,6752.07
+ORD-00693,2025-08-10,Storage Box,Home & Kitchen,East,Online,Nila,5,1878.23,0.15,7982.48,5378.23,2604.25
+ORD-00694,2025-09-13,Cotton Shirt,Clothing,East,Distributor,Diya,8,3268.34,0.1,23532.05,13082.63,10449.42
+ORD-00695,2025-04-06,Bookshelf,Furniture,East,Distributor,Nila,5,7628.17,0.1,34326.76,26492.37,7834.39
+ORD-00696,2025-12-25,Cookware Set,Home & Kitchen,North,Online,Nila,4,2051.3,0.1,7384.68,4836.34,2548.34
+ORD-00697,2025-04-17,Smart Watch,Electronics,East,Distributor,Meera,7,5235.12,0.0,36645.84,24160.29,12485.55
+ORD-00698,2025-09-26,Table Lamp,Furniture,South,Online,Kavin,6,10628.45,0.0,63770.7,45647.76,18122.94
+ORD-00699,2025-08-17,Storage Box,Home & Kitchen,South,Retail Store,Aarav,5,3985.91,0.0,19929.55,9597.16,10332.39
+ORD-00700,2025-12-07,Wireless Headphones,Electronics,Central,Retail Store,Kavin,7,6608.69,0.05,43947.79,34194.05,9753.74
+ORD-00701,2025-05-26,Cookware Set,Home & Kitchen,East,Retail Store,Meera,5,5322.32,0.0,26611.6,12783.87,13827.73
+ORD-00702,2025-07-16,Mixer Grinder,Home & Kitchen,North,Online,Meera,5,2634.64,0.0,13173.2,6429.59,6743.61
+ORD-00703,2025-07-06,Storage Box,Home & Kitchen,South,Distributor,Nila,7,3998.13,0.0,27986.91,18573.07,9413.84
+ORD-00704,2025-10-23,Wireless Headphones,Electronics,South,Online,Nila,3,2187.53,0.1,5906.33,4896.39,1009.94
+ORD-00705,2025-02-11,Bluetooth Speaker,Electronics,North,Retail Store,Diya,4,3398.68,0.0,13594.72,8605.5,4989.22
+ORD-00706,2025-12-24,USB-C Hub,Electronics,South,Online,Ishaan,5,5608.95,0.0,28044.75,18375.1,9669.65
+ORD-00707,2025-06-11,Wireless Headphones,Electronics,South,Online,Kavin,1,1492.48,0.15,1268.61,907.58,361.03
+ORD-00708,2025-02-03,Bluetooth Speaker,Electronics,South,Online,Nila,5,6734.09,0.2,26936.36,17329.29,9607.07
+ORD-00709,2025-10-05,Storage Box,Home & Kitchen,West,Distributor,Diya,4,4910.54,0.0,19642.16,10495.51,9146.65
+ORD-00710,2025-05-22,Denim Jeans,Clothing,Central,Distributor,Aarav,5,1406.66,0.0,7033.3,3871.68,3161.62
+ORD-00711,2025-11-02,Smart Watch,Electronics,East,Retail Store,Aarav,7,1497.78,0.1,9436.01,6094.03,3341.98
+ORD-00712,2025-12-06,Backpack,Clothing,West,Online,Meera,6,4064.8,0.1,21949.92,13388.63,8561.29
+ORD-00713,2025-10-06,Smart Watch,Electronics,Central,Retail Store,Diya,3,10526.55,0.05,30000.67,23222.97,6777.7
+ORD-00714,2025-12-22,Denim Jeans,Clothing,North,Distributor,Aarav,8,3142.45,0.0,25139.6,17432.12,7707.48
+ORD-00715,2025-08-08,Denim Jeans,Clothing,West,Online,Meera,2,3340.68,0.1,6013.22,4666.86,1346.36
+ORD-00716,2025-03-18,Running Shoes,Clothing,Central,Online,Aarav,1,3425.95,0.2,2740.76,1842.9,897.86
+ORD-00717,2025-12-29,Bookshelf,Furniture,East,Retail Store,Aarav,2,16852.8,0.0,33705.6,21583.91,12121.69
+ORD-00718,2025-03-07,Running Shoes,Clothing,West,Retail Store,Diya,2,324.07,0.2,518.51,490.45,28.06
+ORD-00719,2025-06-12,Study Desk,Furniture,West,Retail Store,Meera,4,2330.54,0.0,9322.16,4930.37,4391.79
+ORD-00720,2025-05-08,Bluetooth Speaker,Electronics,East,Distributor,Kavin,6,6318.33,0.15,32223.48,26212.44,6011.04
+ORD-00721,2025-02-02,Study Desk,Furniture,North,Retail Store,Meera,8,11389.3,0.0,91114.4,48481.54,42632.86
+ORD-00722,2025-07-30,Running Shoes,Clothing,West,Online,Diya,8,586.71,0.1,4224.31,2640.43,1583.88
+ORD-00723,2025-04-03,Wireless Headphones,Electronics,East,Distributor,Nila,2,2319.01,0.0,4638.02,2493.2,2144.82
+ORD-00724,2025-12-17,Smart Watch,Electronics,North,Retail Store,Nila,7,4987.15,0.1,31419.04,21805.44,9613.6
+ORD-00725,2025-12-14,Bluetooth Speaker,Electronics,West,Distributor,Meera,4,9984.72,0.0,39938.88,28597.31,11341.57
+ORD-00726,2025-08-13,Bookshelf,Furniture,Central,Retail Store,Aarav,3,10233.46,0.15,26095.32,21291.36,4803.96
+ORD-00727,2025-10-03,Storage Box,Home & Kitchen,East,Distributor,Ishaan,8,2252.37,0.1,16217.06,13584.02,2633.04
+ORD-00728,2025-04-08,Storage Box,Home & Kitchen,North,Retail Store,Kavin,3,2702.61,0.1,7297.05,5380.74,1916.31
+ORD-00729,2025-02-28,Bluetooth Speaker,Electronics,North,Distributor,Diya,6,2286.54,0.0,13719.24,8948.81,4770.43
+ORD-00730,2025-03-10,Smart Watch,Electronics,Central,Retail Store,Meera,2,2417.86,0.0,4835.72,3638.18,1197.54
+ORD-00731,2025-03-18,Denim Jeans,Clothing,Central,Online,Ishaan,1,2200.28,0.1,1980.25,1139.58,840.67
+ORD-00732,2025-03-26,Smart Watch,Electronics,East,Distributor,Diya,1,7721.7,0.2,6177.36,4768.73,1408.63
+ORD-00733,2025-03-16,Wireless Headphones,Electronics,South,Retail Store,Ishaan,4,11218.71,0.05,42631.1,25266.23,17364.87
+ORD-00734,2025-08-02,Mixer Grinder,Home & Kitchen,South,Distributor,Nila,4,4264.88,0.05,16206.54,8864.86,7341.68
+ORD-00735,2025-02-16,Bluetooth Speaker,Electronics,Central,Online,Aarav,6,1409.73,0.05,8035.46,4730.73,3304.73
+ORD-00736,2025-01-30,Wireless Headphones,Electronics,Central,Online,Meera,5,7244.52,0.0,36222.6,20387.49,15835.11
+ORD-00737,2025-07-28,Denim Jeans,Clothing,Central,Distributor,Nila,6,684.17,0.1,3694.52,3095.8,598.72
+ORD-00738,2025-07-01,Water Bottle,Home & Kitchen,East,Retail Store,Ishaan,7,745.12,0.2,4172.67,3169.88,1002.79
+ORD-00739,2025-07-18,Study Desk,Furniture,Central,Retail Store,Diya,6,3200.23,0.0,19201.38,9415.17,9786.21
+ORD-00740,2025-11-29,Smart Watch,Electronics,South,Online,Kavin,2,9069.17,0.0,18138.34,14147.15,3991.19
+ORD-00741,2025-12-08,Bluetooth Speaker,Electronics,South,Retail Store,Diya,2,6572.08,0.1,11829.74,8632.39,3197.35
+ORD-00742,2025-10-23,Backpack,Clothing,North,Online,Aarav,6,3809.39,0.15,19427.89,14135.37,5292.52
+ORD-00743,2025-02-25,Wireless Headphones,Electronics,South,Distributor,Nila,2,6359.75,0.0,12719.5,8392.5,4327.0
+ORD-00744,2025-12-07,Backpack,Clothing,West,Retail Store,Nila,6,2123.42,0.05,12103.49,6970.63,5132.86
+ORD-00745,2025-05-22,Storage Box,Home & Kitchen,West,Retail Store,Ishaan,7,4264.11,0.05,28356.33,18560.14,9796.19
+ORD-00746,2025-07-15,Wireless Headphones,Electronics,East,Retail Store,Meera,3,7555.61,0.15,19266.81,11651.94,7614.87
+ORD-00747,2025-07-18,Denim Jeans,Clothing,North,Online,Meera,6,314.62,0.0,1887.72,1348.57,539.15
+ORD-00748,2025-05-04,Mixer Grinder,Home & Kitchen,South,Retail Store,Nila,3,3250.89,0.0,9752.67,5923.45,3829.22
+ORD-00749,2025-07-12,Cookware Set,Home & Kitchen,East,Online,Aarav,1,1902.01,0.0,1902.01,1004.68,897.33
+ORD-00750,2025-03-10,Storage Box,Home & Kitchen,West,Retail Store,Aarav,3,2326.53,0.05,6630.61,4735.85,1894.76
+ORD-00751,2025-01-28,Running Shoes,Clothing,North,Online,Meera,5,3389.37,0.15,14404.82,11294.32,3110.5
+ORD-00752,2025-02-17,Running Shoes,Clothing,North,Retail Store,Aarav,3,2452.42,0.1,6621.53,4331.95,2289.58
+ORD-00753,2025-11-20,Office Chair,Furniture,East,Distributor,Diya,1,4380.72,0.1,3942.65,2606.01,1336.64
+ORD-00754,2025-09-13,Wireless Headphones,Electronics,South,Online,Diya,2,1310.08,0.15,2227.14,1359.29,867.85
+ORD-00755,2025-06-18,Table Lamp,Furniture,West,Distributor,Aarav,2,10453.23,0.0,20906.46,10739.88,10166.58
+ORD-00756,2025-04-26,Backpack,Clothing,South,Online,Nila,6,4162.03,0.0,24972.18,18386.32,6585.86
+ORD-00757,2025-11-18,USB-C Hub,Electronics,North,Retail Store,Nila,1,5727.97,0.1,5155.17,4306.6,848.57
+ORD-00758,2025-02-11,Cookware Set,Home & Kitchen,North,Distributor,Ishaan,5,5892.04,0.0,29460.2,14301.15,15159.05
+ORD-00759,2025-02-21,Water Bottle,Home & Kitchen,North,Online,Ishaan,5,1160.75,0.2,4643.0,3861.79,781.21
+ORD-00760,2025-01-15,Water Bottle,Home & Kitchen,Central,Retail Store,Meera,8,2120.49,0.1,15267.53,10200.99,5066.54
+ORD-00761,2025-01-14,Storage Box,Home & Kitchen,East,Distributor,Nila,1,5116.3,0.0,5116.3,2951.04,2165.26
+ORD-00762,2025-06-06,Backpack,Clothing,West,Distributor,Nila,1,3697.52,0.1,3327.77,2580.36,747.41
+ORD-00763,2025-07-20,Denim Jeans,Clothing,North,Retail Store,Nila,4,531.95,0.15,1808.63,1052.58,756.05
+ORD-00764,2025-06-30,Running Shoes,Clothing,Central,Retail Store,Ishaan,8,310.83,0.15,2113.64,1620.76,492.88
+ORD-00765,2025-02-02,Mixer Grinder,Home & Kitchen,South,Distributor,Kavin,1,648.61,0.05,616.18,373.04,243.14
+ORD-00766,2025-09-10,USB-C Hub,Electronics,East,Retail Store,Meera,4,1254.81,0.1,4517.32,2623.64,1893.68
+ORD-00767,2025-10-12,Water Bottle,Home & Kitchen,West,Retail Store,Meera,8,5072.55,0.05,38551.38,27178.83,11372.55
+ORD-00768,2025-07-14,USB-C Hub,Electronics,Central,Retail Store,Nila,7,5297.59,0.2,29666.5,27940.14,1726.36
+ORD-00769,2025-05-20,Backpack,Clothing,East,Retail Store,Ishaan,5,3804.5,0.1,17120.25,11265.39,5854.86
+ORD-00770,2025-01-17,Office Chair,Furniture,East,Online,Meera,5,5355.03,0.15,22758.88,13746.78,9012.1
+ORD-00771,2025-12-17,Office Chair,Furniture,East,Retail Store,Meera,8,8380.74,0.05,63693.62,39685.09,24008.53
+ORD-00772,2025-01-03,Denim Jeans,Clothing,East,Retail Store,Ishaan,6,490.2,0.15,2500.02,2090.41,409.61
+ORD-00773,2025-06-05,Mixer Grinder,Home & Kitchen,North,Retail Store,Aarav,3,986.72,0.0,2960.16,1953.73,1006.43
+ORD-00774,2025-10-13,Bookshelf,Furniture,South,Online,Ishaan,2,15031.94,0.05,28560.69,15259.23,13301.46
+ORD-00775,2025-07-18,Bookshelf,Furniture,Central,Retail Store,Kavin,5,14417.88,0.1,64880.46,40827.77,24052.69
+ORD-00776,2025-06-12,USB-C Hub,Electronics,Central,Retail Store,Meera,2,10305.81,0.0,20611.62,12044.61,8567.01
+ORD-00777,2025-11-03,Water Bottle,Home & Kitchen,South,Distributor,Kavin,6,4797.23,0.05,27344.21,22258.89,5085.32
+ORD-00778,2025-06-10,Wireless Headphones,Electronics,North,Retail Store,Kavin,7,11469.37,0.15,68242.75,43391.69,24851.06
+ORD-00779,2025-01-29,USB-C Hub,Electronics,East,Distributor,Diya,4,3297.48,0.15,11211.43,8470.3,2741.13
+ORD-00780,2025-05-13,Bookshelf,Furniture,North,Online,Diya,7,11865.32,0.15,70598.65,49324.82,21273.83
+ORD-00781,2025-12-20,Mixer Grinder,Home & Kitchen,South,Distributor,Aarav,8,5131.46,0.0,41051.68,31343.94,9707.74
+ORD-00782,2025-10-16,Cotton Shirt,Clothing,West,Distributor,Ishaan,6,1637.22,0.1,8840.99,7582.06,1258.93
+ORD-00783,2025-09-16,Running Shoes,Clothing,South,Retail Store,Diya,8,1168.78,0.0,9350.24,6744.38,2605.86
+ORD-00784,2025-02-27,Backpack,Clothing,North,Online,Diya,3,1717.69,0.1,4637.76,3619.56,1018.2
+ORD-00785,2025-12-04,USB-C Hub,Electronics,North,Online,Kavin,6,7518.52,0.0,45111.12,24562.96,20548.16
+ORD-00786,2025-04-04,Cookware Set,Home & Kitchen,East,Online,Kavin,2,1480.44,0.0,2960.88,2168.78,792.1
+ORD-00787,2025-10-02,Bluetooth Speaker,Electronics,North,Distributor,Kavin,6,6399.52,0.0,38397.12,25212.7,13184.42
+ORD-00788,2025-11-10,Wireless Headphones,Electronics,South,Retail Store,Nila,8,1735.22,0.1,12493.58,10704.99,1788.59
+ORD-00789,2025-02-16,Smart Watch,Electronics,South,Retail Store,Meera,1,8734.98,0.0,8734.98,6043.2,2691.78
+ORD-00790,2025-01-29,Cookware Set,Home & Kitchen,North,Distributor,Diya,4,3900.5,0.0,15602.0,11974.96,3627.04
+ORD-00791,2025-05-11,Denim Jeans,Clothing,Central,Online,Ishaan,7,1087.88,0.15,6472.89,4818.17,1654.72
+ORD-00792,2025-12-11,USB-C Hub,Electronics,East,Online,Ishaan,6,10581.79,0.0,63490.74,48185.02,15305.72
+ORD-00793,2025-07-28,Bookshelf,Furniture,Central,Online,Kavin,7,15405.15,0.05,102444.25,51915.02,50529.23
+ORD-00794,2025-10-17,Denim Jeans,Clothing,North,Online,Meera,7,1583.78,0.0,11086.46,6035.98,5050.48
+ORD-00795,2025-12-22,Office Chair,Furniture,West,Retail Store,Nila,1,11234.32,0.05,10672.6,6359.63,4312.97
+ORD-00796,2025-12-20,Running Shoes,Clothing,Central,Online,Nila,3,3147.03,0.0,9441.09,4828.57,4612.52
+ORD-00797,2025-09-16,Wireless Headphones,Electronics,West,Retail Store,Aarav,3,8753.71,0.15,22321.96,13293.01,9028.95
+ORD-00798,2025-05-21,Bluetooth Speaker,Electronics,East,Retail Store,Ishaan,4,958.02,0.2,3065.66,2877.62,188.04
+ORD-00799,2025-09-08,Water Bottle,Home & Kitchen,Central,Retail Store,Nila,4,6155.96,0.15,20930.26,16740.26,4190.0
+ORD-00800,2025-03-09,Cookware Set,Home & Kitchen,North,Retail Store,Nila,3,1095.79,0.05,3123.0,1806.98,1316.02
+ORD-00801,2025-12-30,Cookware Set,Home & Kitchen,South,Online,Meera,8,3659.32,0.15,24883.38,21429.72,3453.66
+ORD-00802,2025-04-24,Backpack,Clothing,West,Retail Store,Meera,1,1311.96,0.1,1180.76,760.03,420.73
+ORD-00803,2025-08-28,Wireless Headphones,Electronics,Central,Distributor,Meera,3,5427.62,0.1,14654.57,12515.57,2139.0
+ORD-00804,2025-01-07,Bookshelf,Furniture,East,Online,Nila,2,1218.35,0.05,2314.86,1230.66,1084.2
+ORD-00805,2025-07-27,Office Chair,Furniture,Central,Retail Store,Kavin,5,16843.36,0.2,67373.44,54310.07,13063.37
+ORD-00806,2025-11-26,Denim Jeans,Clothing,Central,Retail Store,Nila,8,2772.34,0.0,22178.72,15367.37,6811.35
+ORD-00807,2025-02-05,Bluetooth Speaker,Electronics,East,Online,Nila,2,9266.5,0.05,17606.35,9594.23,8012.12
+ORD-00808,2025-01-11,Study Desk,Furniture,South,Retail Store,Nila,8,17742.86,0.0,141942.88,109797.99,32144.89
+ORD-00809,2025-08-09,Cotton Shirt,Clothing,North,Online,Aarav,3,3738.38,0.0,11215.14,6940.08,4275.06
+ORD-00810,2025-02-22,Smart Watch,Electronics,South,Online,Nila,1,11890.51,0.05,11295.98,7320.23,3975.75
+ORD-00811,2025-10-15,Wireless Headphones,Electronics,West,Retail Store,Meera,4,8928.06,0.15,30355.4,23579.27,6776.13
+ORD-00812,2025-07-23,Smart Watch,Electronics,Central,Retail Store,Kavin,8,8950.86,0.0,71606.88,42902.68,28704.2
+ORD-00813,2025-05-16,Denim Jeans,Clothing,West,Distributor,Ishaan,8,1795.93,0.1,12930.7,9520.38,3410.32
+ORD-00814,2025-12-05,Cookware Set,Home & Kitchen,Central,Online,Diya,1,3711.37,0.0,3711.37,2638.55,1072.82
+ORD-00815,2025-03-01,Smart Watch,Electronics,South,Distributor,Aarav,3,4585.77,0.0,13757.31,10014.05,3743.26
+ORD-00816,2025-08-07,Bookshelf,Furniture,East,Online,Ishaan,6,11681.75,0.0,70090.5,38714.84,31375.66
+ORD-00817,2025-09-06,Denim Jeans,Clothing,South,Online,Ishaan,2,3122.5,0.2,4996.0,3376.83,1619.17
+ORD-00818,2025-11-01,Backpack,Clothing,East,Online,Ishaan,2,4052.17,0.1,7293.91,5201.77,2092.14
+ORD-00819,2025-11-03,Denim Jeans,Clothing,East,Retail Store,Kavin,8,4200.14,0.05,31921.06,22418.28,9502.78
+ORD-00820,2025-03-11,Cookware Set,Home & Kitchen,North,Distributor,Diya,1,4154.64,0.0,4154.64,2552.55,1602.09
+ORD-00821,2025-04-30,Mixer Grinder,Home & Kitchen,South,Online,Nila,7,2736.01,0.0,19152.07,12855.25,6296.82
+ORD-00822,2025-09-16,Water Bottle,Home & Kitchen,West,Distributor,Kavin,7,5574.59,0.1,35119.92,23582.02,11537.9
+ORD-00823,2025-12-13,Denim Jeans,Clothing,South,Retail Store,Meera,3,877.73,0.0,2633.19,2013.89,619.3
+ORD-00824,2025-02-24,Wireless Headphones,Electronics,Central,Distributor,Ishaan,5,7608.01,0.05,36138.05,25887.26,10250.79
+ORD-00825,2025-11-21,Mixer Grinder,Home & Kitchen,Central,Online,Aarav,2,1216.78,0.0,2433.56,1453.76,979.8
+ORD-00826,2025-07-09,Smart Watch,Electronics,West,Online,Meera,7,10133.66,0.0,70935.62,50211.54,20724.08
+ORD-00827,2025-07-04,Smart Watch,Electronics,Central,Distributor,Ishaan,7,11324.11,0.0,79268.77,55437.7,23831.07
+ORD-00828,2025-11-11,Smart Watch,Electronics,Central,Distributor,Diya,3,8932.74,0.1,24118.4,20305.26,3813.14
+ORD-00829,2025-07-10,Denim Jeans,Clothing,South,Distributor,Diya,4,1004.23,0.15,3414.38,2349.12,1065.26
+ORD-00830,2025-12-25,Cookware Set,Home & Kitchen,East,Online,Ishaan,1,4460.28,0.0,4460.28,2144.16,2316.12
+ORD-00831,2025-12-29,Bookshelf,Furniture,South,Online,Nila,8,13839.46,0.1,99644.11,65457.48,34186.63
+ORD-00832,2025-10-29,USB-C Hub,Electronics,North,Distributor,Ishaan,3,4253.01,0.15,10845.18,7294.96,3550.22
+ORD-00833,2025-12-21,Cotton Shirt,Clothing,North,Distributor,Ishaan,8,1199.59,0.1,8637.05,6913.55,1723.5
+ORD-00834,2025-04-20,Cotton Shirt,Clothing,North,Retail Store,Kavin,8,3176.73,0.0,25413.84,15250.35,10163.49
+ORD-00835,2025-06-24,Cotton Shirt,Clothing,West,Online,Aarav,3,2444.76,0.0,7334.28,3571.41,3762.87
+ORD-00836,2025-09-15,Storage Box,Home & Kitchen,Central,Online,Aarav,6,4466.68,0.0,26800.08,20064.21,6735.87
+ORD-00837,2025-10-21,Mixer Grinder,Home & Kitchen,East,Online,Aarav,4,997.69,0.1,3591.68,2315.83,1275.85
+ORD-00838,2025-05-02,Denim Jeans,Clothing,South,Retail Store,Ishaan,3,2721.08,0.15,6938.75,4920.33,2018.42
+ORD-00839,2025-08-31,Denim Jeans,Clothing,North,Retail Store,Meera,3,1920.58,0.1,5185.57,3507.83,1677.74
+ORD-00840,2025-01-30,Bookshelf,Furniture,East,Distributor,Kavin,3,2222.49,0.1,6000.72,5165.91,834.81
+ORD-00841,2025-06-07,Bluetooth Speaker,Electronics,East,Distributor,Kavin,6,10144.15,0.1,54778.41,45286.31,9492.1
+ORD-00842,2025-12-14,Bookshelf,Furniture,West,Online,Aarav,3,2692.01,0.15,6864.63,4685.5,2179.13
+ORD-00843,2025-03-26,Water Bottle,Home & Kitchen,West,Retail Store,Meera,5,5187.74,0.0,25938.7,19952.75,5985.95
+ORD-00844,2025-03-06,Wireless Headphones,Electronics,Central,Online,Diya,4,8027.15,0.1,28897.74,24442.98,4454.76
+ORD-00845,2025-09-19,USB-C Hub,Electronics,South,Online,Kavin,1,5422.85,0.1,4880.57,2782.6,2097.97
+ORD-00846,2025-12-27,USB-C Hub,Electronics,North,Distributor,Meera,8,11709.89,0.15,79627.25,63394.31,16232.94
+ORD-00847,2025-01-13,Backpack,Clothing,West,Distributor,Ishaan,5,2415.44,0.05,11473.34,7690.08,3783.26
+ORD-00848,2025-04-22,Water Bottle,Home & Kitchen,East,Distributor,Kavin,7,5209.89,0.05,34645.77,20572.04,14073.73
+ORD-00849,2025-02-08,Wireless Headphones,Electronics,Central,Online,Kavin,5,6967.3,0.0,34836.5,25074.28,9762.22
+ORD-00850,2025-05-05,Mixer Grinder,Home & Kitchen,East,Retail Store,Aarav,8,1247.02,0.15,8479.74,6454.56,2025.18
+ORD-00851,2025-12-02,Cotton Shirt,Clothing,North,Retail Store,Nila,7,1473.34,0.0,10313.38,7878.34,2435.04
+ORD-00852,2025-05-01,Study Desk,Furniture,East,Online,Aarav,7,7819.68,0.0,54737.76,35313.83,19423.93
+ORD-00853,2025-06-23,Bookshelf,Furniture,Central,Distributor,Diya,6,3487.95,0.1,18834.93,14746.57,4088.36
+ORD-00854,2025-08-07,Bluetooth Speaker,Electronics,North,Online,Diya,8,11241.53,0.15,76442.4,46194.26,30248.14
+ORD-00855,2025-01-26,Wireless Headphones,Electronics,South,Distributor,Meera,3,11710.8,0.1,31619.16,24700.8,6918.36
+ORD-00856,2025-05-03,Running Shoes,Clothing,West,Distributor,Nila,3,911.51,0.1,2461.08,1558.65,902.43
+ORD-00857,2025-11-24,Smart Watch,Electronics,Central,Online,Kavin,8,3566.62,0.05,27106.31,19639.03,7467.28
+ORD-00858,2025-05-08,Cookware Set,Home & Kitchen,Central,Online,Aarav,8,391.11,0.0,3128.88,2085.46,1043.42
+ORD-00859,2025-06-16,Bookshelf,Furniture,East,Distributor,Meera,3,15453.48,0.05,44042.42,29014.83,15027.59
+ORD-00860,2025-01-09,Bluetooth Speaker,Electronics,Central,Online,Ishaan,4,5912.9,0.1,21286.44,14381.93,6904.51
+ORD-00861,2025-11-12,Bluetooth Speaker,Electronics,South,Distributor,Aarav,2,11864.41,0.1,21355.94,13242.75,8113.19
+ORD-00862,2025-04-02,Cotton Shirt,Clothing,West,Distributor,Kavin,6,2962.16,0.1,15995.66,9480.3,6515.36
+ORD-00863,2025-02-01,Backpack,Clothing,North,Distributor,Nila,2,507.01,0.15,861.92,611.8,250.12
+ORD-00864,2025-03-27,Bookshelf,Furniture,North,Online,Aarav,4,3011.27,0.05,11442.83,7722.38,3720.45
+ORD-00865,2025-02-17,Water Bottle,Home & Kitchen,North,Online,Meera,2,4529.88,0.0,9059.76,5599.66,3460.1
+ORD-00866,2025-04-20,Water Bottle,Home & Kitchen,Central,Distributor,Ishaan,7,1417.43,0.05,9425.91,6440.85,2985.06
+ORD-00867,2025-04-27,Smart Watch,Electronics,Central,Online,Nila,8,11145.19,0.1,80245.37,58765.31,21480.06
+ORD-00868,2025-01-31,Office Chair,Furniture,Central,Distributor,Kavin,5,3339.2,0.1,15026.4,11901.89,3124.51
+ORD-00869,2025-03-10,Cotton Shirt,Clothing,West,Online,Kavin,5,835.21,0.0,4176.05,2044.51,2131.54
+ORD-00870,2025-10-14,Bookshelf,Furniture,North,Online,Aarav,2,14516.07,0.05,27580.53,15375.18,12205.35
+ORD-00871,2025-06-04,Denim Jeans,Clothing,South,Online,Ishaan,4,2064.12,0.0,8256.48,4050.94,4205.54
+ORD-00872,2025-08-13,Bluetooth Speaker,Electronics,West,Distributor,Aarav,4,8815.55,0.0,35262.2,22546.75,12715.45
+ORD-00873,2025-06-18,Table Lamp,Furniture,West,Distributor,Ishaan,7,9713.63,0.05,64595.64,35205.25,29390.39
+ORD-00874,2025-02-10,Office Chair,Furniture,South,Distributor,Meera,5,14021.55,0.0,70107.75,50161.27,19946.48
+ORD-00875,2025-05-28,Cotton Shirt,Clothing,North,Distributor,Meera,6,1986.23,0.15,10129.77,8504.52,1625.25
+ORD-00876,2025-07-09,Bookshelf,Furniture,West,Online,Diya,7,3506.54,0.0,24545.78,14672.5,9873.28
+ORD-00877,2025-11-29,Bluetooth Speaker,Electronics,South,Retail Store,Aarav,7,8253.83,0.2,46221.45,37527.21,8694.24
+ORD-00878,2025-12-14,Mixer Grinder,Home & Kitchen,West,Online,Diya,5,3052.26,0.1,13735.17,11291.97,2443.2
+ORD-00879,2025-04-19,Bluetooth Speaker,Electronics,Central,Distributor,Kavin,5,3624.69,0.1,16311.11,10484.93,5826.18
+ORD-00880,2025-10-21,Storage Box,Home & Kitchen,South,Online,Ishaan,2,3233.91,0.1,5821.04,3367.77,2453.27
+ORD-00881,2025-02-28,Wireless Headphones,Electronics,North,Distributor,Nila,6,3179.95,0.1,17171.73,14363.97,2807.76
+ORD-00882,2025-12-30,Storage Box,Home & Kitchen,East,Distributor,Nila,3,5646.46,0.1,15245.44,12073.37,3172.07
+ORD-00883,2025-01-22,Study Desk,Furniture,West,Distributor,Nila,7,15979.58,0.2,89485.65,59685.65,29800.0
+ORD-00884,2025-01-06,Cotton Shirt,Clothing,North,Retail Store,Kavin,5,642.76,0.1,2892.42,1710.56,1181.86
+ORD-00885,2025-01-07,Wireless Headphones,Electronics,North,Online,Nila,3,7509.68,0.1,20276.14,16202.8,4073.34
+ORD-00886,2025-04-10,Smart Watch,Electronics,North,Online,Diya,3,7491.75,0.2,17980.2,12495.45,5484.75
+ORD-00887,2025-07-24,Office Chair,Furniture,Central,Retail Store,Meera,8,2334.9,0.05,17745.24,11227.25,6517.99
+ORD-00888,2025-10-06,Cookware Set,Home & Kitchen,North,Retail Store,Ishaan,3,5747.89,0.1,15519.3,9166.72,6352.58
+ORD-00889,2025-02-23,Cookware Set,Home & Kitchen,West,Retail Store,Aarav,7,548.62,0.1,3456.31,2738.46,717.85
+ORD-00890,2025-04-18,Backpack,Clothing,West,Distributor,Diya,6,802.95,0.0,4817.7,2774.18,2043.52
+ORD-00891,2025-01-31,Mixer Grinder,Home & Kitchen,West,Distributor,Diya,2,2792.63,0.15,4747.47,3423.02,1324.45
+ORD-00892,2025-11-07,Study Desk,Furniture,West,Distributor,Kavin,3,8445.91,0.0,25337.73,18756.45,6581.28
+ORD-00893,2025-06-23,Denim Jeans,Clothing,North,Distributor,Ishaan,3,2273.15,0.2,5455.56,4050.75,1404.81
+ORD-00894,2025-11-15,Bluetooth Speaker,Electronics,North,Online,Nila,1,11569.26,0.0,11569.26,7070.88,4498.38
+ORD-00895,2025-08-30,Wireless Headphones,Electronics,North,Retail Store,Aarav,3,9368.2,0.1,25294.14,17272.77,8021.37
+ORD-00896,2025-03-26,Study Desk,Furniture,South,Retail Store,Meera,4,9175.66,0.1,33032.38,17644.13,15388.25
+ORD-00897,2025-05-31,Office Chair,Furniture,West,Distributor,Meera,3,7393.41,0.0,22180.23,16721.2,5459.03
+ORD-00898,2025-06-23,Table Lamp,Furniture,Central,Online,Meera,8,6208.4,0.15,42217.12,34521.71,7695.41
+ORD-00899,2025-10-12,Running Shoes,Clothing,West,Online,Ishaan,3,3444.04,0.2,8265.7,5058.29,3207.41
+ORD-00900,2025-02-28,USB-C Hub,Electronics,North,Distributor,Meera,7,4892.82,0.05,32537.25,26437.12,6100.13
+ORD-00901,2025-09-23,USB-C Hub,Electronics,East,Retail Store,Aarav,1,1132.83,0.05,1076.19,780.3,295.89
+ORD-00902,2025-09-10,Denim Jeans,Clothing,Central,Distributor,Kavin,1,3847.07,0.05,3654.72,2667.3,987.42
+ORD-00903,2025-07-09,Water Bottle,Home & Kitchen,Central,Retail Store,Aarav,5,5005.82,0.15,21274.73,12188.34,9086.39
+ORD-00904,2025-05-12,Water Bottle,Home & Kitchen,South,Online,Aarav,4,5879.03,0.1,21164.51,13830.9,7333.61
+ORD-00905,2025-11-28,Wireless Headphones,Electronics,South,Retail Store,Ishaan,6,7602.13,0.05,43332.14,35472.19,7859.95
+ORD-00906,2025-06-22,Cotton Shirt,Clothing,Central,Retail Store,Nila,1,4198.57,0.2,3358.86,2057.23,1301.63
+ORD-00907,2025-12-03,Storage Box,Home & Kitchen,East,Online,Ishaan,4,2491.53,0.1,8969.51,6803.55,2165.96
+ORD-00908,2025-08-25,Office Chair,Furniture,West,Distributor,Ishaan,6,13654.12,0.1,73732.25,40073.6,33658.65
+ORD-00909,2025-10-17,Study Desk,Furniture,North,Distributor,Ishaan,7,1612.63,0.15,9595.15,7201.91,2393.24
+ORD-00910,2025-12-04,Running Shoes,Clothing,North,Online,Nila,4,2819.8,0.05,10715.24,7297.55,3417.69
+ORD-00911,2025-05-18,Study Desk,Furniture,East,Distributor,Ishaan,2,13468.88,0.05,25590.87,19485.49,6105.38
+ORD-00912,2025-09-06,Table Lamp,Furniture,East,Distributor,Nila,6,8485.55,0.1,45821.97,33886.9,11935.07
+ORD-00913,2025-08-08,Cookware Set,Home & Kitchen,Central,Online,Meera,7,1857.48,0.1,11702.12,7340.37,4361.75
+ORD-00914,2025-01-13,Cotton Shirt,Clothing,East,Distributor,Aarav,1,3220.85,0.1,2898.76,1851.02,1047.74
+ORD-00915,2025-08-09,Water Bottle,Home & Kitchen,South,Online,Aarav,6,1740.23,0.05,9919.31,6163.82,3755.49
+ORD-00916,2025-02-15,Study Desk,Furniture,East,Online,Ishaan,6,9096.29,0.0,54577.74,29965.68,24612.06
+ORD-00917,2025-01-18,Water Bottle,Home & Kitchen,West,Distributor,Diya,1,4076.2,0.0,4076.2,2155.33,1920.87
+ORD-00918,2025-04-12,Cotton Shirt,Clothing,North,Retail Store,Aarav,4,4489.68,0.05,17060.78,12786.96,4273.82
+ORD-00919,2025-06-15,Smart Watch,Electronics,East,Retail Store,Meera,5,11818.8,0.1,53184.6,41736.1,11448.5
+ORD-00920,2025-08-12,Smart Watch,Electronics,East,Distributor,Ishaan,8,3695.13,0.0,29561.04,16793.11,12767.93
+ORD-00921,2025-06-21,Mixer Grinder,Home & Kitchen,East,Online,Kavin,6,4161.46,0.05,23720.32,13824.2,9896.12
+ORD-00922,2025-01-04,Table Lamp,Furniture,North,Distributor,Aarav,6,1306.88,0.2,6273.02,5608.55,664.47
+ORD-00923,2025-02-19,Table Lamp,Furniture,South,Online,Ishaan,1,2024.03,0.1,1821.63,1446.18,375.45
+ORD-00924,2025-12-06,Mixer Grinder,Home & Kitchen,East,Retail Store,Nila,7,2504.1,0.1,15775.83,12556.22,3219.61
+ORD-00925,2025-01-03,Study Desk,Furniture,North,Online,Kavin,5,7483.26,0.05,35545.49,24965.03,10580.46
+ORD-00926,2025-03-25,Office Chair,Furniture,West,Retail Store,Ishaan,5,15066.67,0.15,64033.35,45018.09,19015.26
+ORD-00927,2025-05-28,USB-C Hub,Electronics,West,Online,Nila,6,10322.06,0.15,52642.51,46587.73,6054.78
+ORD-00928,2025-04-02,Cotton Shirt,Clothing,Central,Distributor,Nila,8,489.02,0.0,3912.16,2245.79,1666.37
+ORD-00929,2025-07-23,Storage Box,Home & Kitchen,East,Online,Aarav,4,5703.35,0.1,20532.06,13718.88,6813.18
+ORD-00930,2025-12-08,Water Bottle,Home & Kitchen,West,Retail Store,Aarav,7,883.59,0.15,5257.36,4179.22,1078.14
+ORD-00931,2025-04-17,Table Lamp,Furniture,South,Distributor,Meera,1,1424.65,0.15,1210.95,830.24,380.71
+ORD-00932,2025-10-05,Cotton Shirt,Clothing,South,Online,Aarav,1,4253.18,0.0,4253.18,3032.51,1220.67
+ORD-00933,2025-02-16,Bluetooth Speaker,Electronics,North,Distributor,Meera,4,8395.74,0.0,33582.96,16637.47,16945.49
+ORD-00934,2025-01-18,Bluetooth Speaker,Electronics,South,Retail Store,Diya,8,7663.93,0.05,58245.87,40071.2,18174.67
+ORD-00935,2025-03-07,Wireless Headphones,Electronics,Central,Distributor,Aarav,5,3042.6,0.15,12931.05,10489.68,2441.37
+ORD-00936,2025-01-24,Table Lamp,Furniture,South,Distributor,Aarav,6,12725.9,0.1,68719.86,50526.96,18192.9
+ORD-00937,2025-09-27,Study Desk,Furniture,West,Online,Kavin,1,14018.95,0.15,11916.11,9946.66,1969.45
+ORD-00938,2025-03-17,USB-C Hub,Electronics,West,Online,Diya,1,11649.2,0.0,11649.2,6764.31,4884.89
+ORD-00939,2025-11-08,Study Desk,Furniture,East,Distributor,Aarav,8,9235.85,0.15,62803.78,40779.35,22024.43
+ORD-00940,2025-05-09,Cookware Set,Home & Kitchen,East,Distributor,Kavin,3,3781.45,0.15,9642.7,8114.3,1528.4
+ORD-00941,2025-03-10,Running Shoes,Clothing,East,Distributor,Meera,4,2864.08,0.0,11456.32,7911.49,3544.83
+ORD-00942,2025-08-31,Study Desk,Furniture,South,Retail Store,Nila,1,15651.38,0.1,14086.24,9990.56,4095.68
+ORD-00943,2025-01-24,Wireless Headphones,Electronics,East,Retail Store,Nila,3,3076.73,0.05,8768.68,6337.45,2431.23
+ORD-00944,2025-04-09,Smart Watch,Electronics,East,Retail Store,Diya,7,5890.59,0.1,37110.72,26197.04,10913.68
+ORD-00945,2025-03-06,Cookware Set,Home & Kitchen,West,Retail Store,Ishaan,5,3641.81,0.05,17298.6,10091.77,7206.83
+ORD-00946,2025-03-16,USB-C Hub,Electronics,Central,Retail Store,Nila,5,8274.55,0.0,41372.75,27142.11,14230.64
+ORD-00947,2025-05-21,USB-C Hub,Electronics,South,Retail Store,Diya,1,2561.28,0.1,2305.15,1656.78,648.37
+ORD-00948,2025-07-29,Bluetooth Speaker,Electronics,North,Distributor,Kavin,2,1723.05,0.1,3101.49,1986.5,1114.99
+ORD-00949,2025-12-12,Table Lamp,Furniture,Central,Distributor,Nila,8,13776.34,0.05,104700.18,84522.89,20177.29
+ORD-00950,2025-08-08,Water Bottle,Home & Kitchen,Central,Retail Store,Diya,2,730.46,0.0,1460.92,1129.42,331.5
+ORD-00951,2025-06-12,Running Shoes,Clothing,West,Online,Aarav,5,2927.26,0.0,14636.3,10200.3,4436.0
+ORD-00952,2025-02-28,Bookshelf,Furniture,South,Distributor,Aarav,2,4155.0,0.05,7894.5,4749.55,3144.95
+ORD-00953,2025-11-07,Backpack,Clothing,North,Online,Diya,7,2709.75,0.0,18968.25,13747.39,5220.86
+ORD-00954,2025-05-23,Running Shoes,Clothing,Central,Online,Aarav,4,1790.4,0.0,7161.6,4957.57,2204.03
+ORD-00955,2025-03-02,Storage Box,Home & Kitchen,East,Retail Store,Aarav,3,4465.45,0.1,12056.71,8540.48,3516.23
+ORD-00956,2025-12-16,USB-C Hub,Electronics,West,Retail Store,Kavin,2,1954.59,0.1,3518.26,2488.05,1030.21
+ORD-00957,2025-08-16,Bluetooth Speaker,Electronics,North,Online,Meera,5,7804.01,0.15,33167.04,19615.61,13551.43
+ORD-00958,2025-08-31,Cotton Shirt,Clothing,East,Retail Store,Aarav,4,2631.35,0.1,9472.86,5430.97,4041.89
+ORD-00959,2025-03-26,Bluetooth Speaker,Electronics,South,Distributor,Aarav,8,10037.03,0.05,76281.43,57171.26,19110.17
+ORD-00960,2025-10-02,Bluetooth Speaker,Electronics,Central,Retail Store,Meera,1,7937.87,0.0,7937.87,5541.72,2396.15
+ORD-00961,2025-03-07,Bluetooth Speaker,Electronics,West,Online,Ishaan,2,5190.78,0.05,9862.48,8039.6,1822.88
+ORD-00962,2025-08-25,Backpack,Clothing,West,Distributor,Kavin,8,2138.69,0.0,17109.52,11268.3,5841.22
+ORD-00963,2025-01-12,Cotton Shirt,Clothing,Central,Retail Store,Meera,4,3242.99,0.05,12323.36,9920.7,2402.66
+ORD-00964,2025-12-25,Storage Box,Home & Kitchen,South,Distributor,Diya,6,3820.12,0.15,19482.61,15199.49,4283.12
+ORD-00965,2025-10-30,Bluetooth Speaker,Electronics,Central,Online,Ishaan,8,1930.25,0.05,14669.9,8339.64,6330.26
+ORD-00966,2025-01-18,Storage Box,Home & Kitchen,North,Retail Store,Ishaan,3,2910.2,0.0,8730.6,6629.59,2101.01
+ORD-00967,2025-08-21,Denim Jeans,Clothing,South,Distributor,Nila,5,3410.99,0.2,13643.96,12913.01,730.95
+ORD-00968,2025-07-19,Water Bottle,Home & Kitchen,Central,Online,Ishaan,5,3941.46,0.1,17736.57,11848.01,5888.56
+ORD-00969,2025-07-17,Bluetooth Speaker,Electronics,Central,Online,Aarav,8,4046.94,0.15,27519.19,16465.93,11053.26
+ORD-00970,2025-01-22,Smart Watch,Electronics,West,Online,Diya,4,1450.05,0.05,5510.19,3050.6,2459.59
+ORD-00971,2025-05-08,Wireless Headphones,Electronics,Central,Retail Store,Meera,2,3933.61,0.15,6687.14,5640.21,1046.93
+ORD-00972,2025-07-31,Table Lamp,Furniture,Central,Online,Aarav,1,1228.97,0.0,1228.97,901.89,327.08
+ORD-00973,2025-01-23,Cookware Set,Home & Kitchen,East,Distributor,Nila,1,1751.57,0.0,1751.57,1159.81,591.76
+ORD-00974,2025-09-14,Study Desk,Furniture,Central,Online,Meera,7,2493.07,0.0,17451.49,11634.26,5817.23
+ORD-00975,2025-04-16,Bookshelf,Furniture,East,Retail Store,Aarav,2,14698.5,0.15,24987.45,21501.19,3486.26
+ORD-00976,2025-03-29,Storage Box,Home & Kitchen,South,Distributor,Diya,4,4934.79,0.05,18752.2,9927.75,8824.45
+ORD-00977,2025-07-04,USB-C Hub,Electronics,West,Retail Store,Aarav,1,4069.77,0.1,3662.79,2800.13,862.66
+ORD-00978,2025-11-14,Denim Jeans,Clothing,West,Online,Kavin,1,752.11,0.1,676.9,517.45,159.45
+ORD-00979,2025-05-29,Office Chair,Furniture,West,Distributor,Nila,3,9884.39,0.05,28170.51,16158.06,12012.45
+ORD-00980,2025-08-14,Wireless Headphones,Electronics,North,Online,Ishaan,3,1303.48,0.0,3910.44,1945.25,1965.19
+ORD-00981,2025-04-29,Cotton Shirt,Clothing,West,Online,Kavin,2,3947.7,0.0,7895.4,4833.8,3061.6
+ORD-00982,2025-10-15,Study Desk,Furniture,West,Online,Nila,6,17444.51,0.0,104667.06,62786.24,41880.82
+ORD-00983,2025-09-28,Storage Box,Home & Kitchen,East,Distributor,Meera,6,5934.51,0.05,33826.71,21952.47,11874.24
+ORD-00984,2025-04-09,USB-C Hub,Electronics,West,Retail Store,Nila,6,8760.62,0.05,49935.53,38642.86,11292.67
+ORD-00985,2025-06-19,Bluetooth Speaker,Electronics,North,Online,Aarav,8,7961.77,0.05,60509.45,37805.14,22704.31
+ORD-00986,2025-10-02,Denim Jeans,Clothing,South,Online,Meera,5,699.22,0.1,3146.49,2221.97,924.52
+ORD-00987,2025-02-08,Office Chair,Furniture,North,Online,Nila,3,2174.86,0.1,5872.12,3457.06,2415.06
+ORD-00988,2025-10-24,Mixer Grinder,Home & Kitchen,West,Online,Ishaan,3,5427.52,0.15,13840.18,8671.86,5168.32
+ORD-00989,2025-12-10,Wireless Headphones,Electronics,West,Online,Nila,8,4673.76,0.1,33651.07,18386.9,15264.17
+ORD-00990,2025-02-26,Bookshelf,Furniture,North,Online,Nila,1,10337.36,0.1,9303.62,7110.86,2192.76
+ORD-00991,2025-02-04,Wireless Headphones,Electronics,West,Distributor,Nila,5,6415.62,0.1,28870.29,18466.09,10404.2
+ORD-00992,2025-05-15,Cotton Shirt,Clothing,Central,Distributor,Nila,8,1582.86,0.05,12029.74,6488.31,5541.43
+ORD-00993,2025-06-29,Office Chair,Furniture,East,Retail Store,Meera,5,2807.97,0.0,14039.85,10084.26,3955.59
+ORD-00994,2025-10-01,Cotton Shirt,Clothing,East,Retail Store,Kavin,4,1523.8,0.0,6095.2,4329.03,1766.17
+ORD-00995,2025-08-14,USB-C Hub,Electronics,West,Online,Meera,5,7218.11,0.0,36090.55,24163.45,11927.1
+ORD-00996,2025-12-21,Mixer Grinder,Home & Kitchen,Central,Online,Ishaan,3,4903.66,0.0,14710.98,9031.15,5679.83
+ORD-00997,2025-03-30,Study Desk,Furniture,North,Online,Meera,5,1460.27,0.1,6571.22,3898.16,2673.06
+ORD-00998,2025-11-14,Bluetooth Speaker,Electronics,Central,Distributor,Aarav,8,4571.05,0.15,31083.14,18707.86,12375.28
+ORD-00999,2025-06-02,Smart Watch,Electronics,Central,Retail Store,Ishaan,3,7501.9,0.15,19129.84,13094.96,6034.88
+ORD-01000,2025-05-25,Study Desk,Furniture,South,Retail Store,Ishaan,6,7179.92,0.0,43079.52,25504.07,17575.45
+ORD-01001,2025-01-13,Running Shoes,Clothing,South,Retail Store,Diya,5,959.97,0.2,3839.88,2564.66,1275.22
+ORD-01002,2025-06-15,Bookshelf,Furniture,North,Retail Store,Kavin,1,16912.19,0.1,15220.97,9464.6,5756.37
+ORD-01003,2025-09-07,Wireless Headphones,Electronics,South,Online,Meera,7,11960.07,0.0,83720.49,62269.96,21450.53
+ORD-01004,2025-07-15,Running Shoes,Clothing,West,Online,Meera,8,4255.94,0.1,30642.77,21682.73,8960.04
+ORD-01005,2025-12-18,Office Chair,Furniture,West,Online,Kavin,3,6779.94,0.05,19322.83,15634.01,3688.82
+ORD-01006,2025-06-29,Wireless Headphones,Electronics,West,Retail Store,Nila,3,5421.63,0.05,15451.65,11398.75,4052.9
+ORD-01007,2025-10-18,Table Lamp,Furniture,Central,Online,Aarav,8,10814.18,0.2,69210.75,47254.12,21956.63
+ORD-01008,2025-08-23,Cookware Set,Home & Kitchen,South,Retail Store,Kavin,4,3731.42,0.0,14925.68,10379.71,4545.97
+ORD-01009,2025-05-18,Bluetooth Speaker,Electronics,North,Online,Ishaan,6,11521.26,0.15,58758.43,36551.01,22207.42
+ORD-01010,2025-08-29,Bluetooth Speaker,Electronics,North,Retail Store,Diya,2,7900.61,0.2,12640.98,8245.9,4395.08
+ORD-01011,2025-06-14,Backpack,Clothing,Central,Online,Ishaan,4,1495.12,0.15,5083.41,4414.72,668.69
+ORD-01012,2025-05-06,Smart Watch,Electronics,South,Retail Store,Diya,7,10439.48,0.05,69422.54,44951.73,24470.81
+ORD-01013,2025-01-07,Wireless Headphones,Electronics,North,Online,Ishaan,3,2219.03,0.2,5325.67,3442.69,1882.98
+ORD-01014,2025-11-27,USB-C Hub,Electronics,East,Distributor,Aarav,4,10261.58,0.1,36941.69,24162.15,12779.54
+ORD-01015,2025-11-24,Mixer Grinder,Home & Kitchen,South,Distributor,Kavin,6,303.01,0.0,1818.06,1100.13,717.93
+ORD-01016,2025-01-06,Water Bottle,Home & Kitchen,North,Distributor,Kavin,3,3298.04,0.1,8904.71,5692.73,3211.98
+ORD-01017,2025-02-19,Cotton Shirt,Clothing,South,Online,Aarav,3,4304.54,0.15,10976.58,9657.26,1319.32
+ORD-01018,2025-05-27,Bluetooth Speaker,Electronics,Central,Retail Store,Meera,7,2921.7,0.1,18406.71,11462.03,6944.68
+ORD-01019,2025-08-04,Backpack,Clothing,South,Retail Store,Diya,7,673.01,0.0,4711.07,2604.9,2106.17
+ORD-01020,2025-02-11,USB-C Hub,Electronics,South,Online,Kavin,5,6080.55,0.1,27362.48,20329.09,7033.39
+ORD-01021,2025-10-12,Running Shoes,Clothing,East,Online,Ishaan,2,2687.39,0.0,5374.78,2996.08,2378.7
+ORD-01022,2025-10-04,Office Chair,Furniture,North,Online,Kavin,7,13027.68,0.0,91193.76,45399.23,45794.53
+ORD-01023,2025-06-06,Backpack,Clothing,West,Online,Ishaan,5,3342.39,0.0,16711.95,8338.95,8373.0
+ORD-01024,2025-06-19,Running Shoes,Clothing,South,Distributor,Ishaan,4,1347.21,0.0,5388.84,3167.79,2221.05
+ORD-01025,2025-12-30,Smart Watch,Electronics,South,Retail Store,Nila,2,4581.72,0.05,8705.27,4501.58,4203.69
+ORD-01026,2025-01-15,Storage Box,Home & Kitchen,Central,Distributor,Nila,6,5801.32,0.05,33067.52,20632.96,12434.56
+ORD-01027,2025-07-29,Storage Box,Home & Kitchen,North,Retail Store,Diya,1,3207.06,0.0,3207.06,2299.9,907.16
+ORD-01028,2025-09-19,Cookware Set,Home & Kitchen,West,Distributor,Nila,7,4901.09,0.05,32592.25,16944.4,15647.85
+ORD-01029,2025-08-22,Cookware Set,Home & Kitchen,East,Retail Store,Aarav,7,5814.59,0.15,34596.81,25630.37,8966.44
+ORD-01030,2025-03-09,Denim Jeans,Clothing,Central,Distributor,Nila,5,3096.05,0.05,14706.24,10138.47,4567.77
+ORD-01031,2025-10-25,Cotton Shirt,Clothing,West,Online,Aarav,4,2841.03,0.0,11364.12,7852.18,3511.94
+ORD-01032,2025-01-22,Office Chair,Furniture,East,Online,Ishaan,5,13167.09,0.05,62543.68,50843.45,11700.23
+ORD-01033,2025-11-25,Table Lamp,Furniture,South,Online,Nila,7,4863.44,0.0,34044.08,20129.46,13914.62
+ORD-01034,2025-10-05,Water Bottle,Home & Kitchen,East,Online,Kavin,6,4026.08,0.15,20533.01,13842.53,6690.48
+ORD-01035,2025-06-13,Storage Box,Home & Kitchen,North,Online,Kavin,7,3654.46,0.1,23023.1,15036.98,7986.12
+ORD-01036,2025-06-13,Study Desk,Furniture,East,Distributor,Kavin,3,9123.47,0.1,24633.37,18673.27,5960.1
+ORD-01037,2025-06-08,Backpack,Clothing,North,Online,Nila,7,1219.61,0.05,8110.41,5373.47,2736.94
+ORD-01038,2025-08-22,Wireless Headphones,Electronics,North,Retail Store,Aarav,5,3538.42,0.0,17692.1,11261.42,6430.68
+ORD-01039,2025-06-17,Running Shoes,Clothing,North,Distributor,Diya,7,1594.54,0.1,10045.6,5837.1,4208.5
+ORD-01040,2025-07-12,Cookware Set,Home & Kitchen,East,Distributor,Kavin,5,588.58,0.05,2795.76,2207.4,588.36
+ORD-01041,2025-07-31,USB-C Hub,Electronics,East,Retail Store,Diya,6,7348.96,0.1,39684.38,29726.08,9958.3
+ORD-01042,2025-10-03,Bluetooth Speaker,Electronics,North,Retail Store,Kavin,2,6604.41,0.0,13208.82,6410.94,6797.88
+ORD-01043,2025-12-20,Wireless Headphones,Electronics,East,Distributor,Meera,1,3757.48,0.1,3381.73,2283.64,1098.09
+ORD-01044,2025-04-19,Cotton Shirt,Clothing,South,Distributor,Ishaan,6,4484.3,0.15,22869.93,20324.37,2545.56
+ORD-01045,2025-01-21,Study Desk,Furniture,Central,Distributor,Diya,1,10352.31,0.0,10352.31,5114.99,5237.32
+ORD-01046,2025-07-13,Water Bottle,Home & Kitchen,West,Distributor,Meera,3,3544.33,0.0,10632.99,6367.21,4265.78
+ORD-01047,2025-12-06,Backpack,Clothing,North,Distributor,Diya,2,3921.07,0.0,7842.14,4865.14,2977.0
+ORD-01048,2025-10-17,Cotton Shirt,Clothing,West,Distributor,Nila,1,580.58,0.05,551.55,312.99,238.56
+ORD-01049,2025-03-07,USB-C Hub,Electronics,West,Online,Meera,4,8032.03,0.0,32128.12,24997.18,7130.94
+ORD-01050,2025-12-23,Study Desk,Furniture,Central,Retail Store,Kavin,3,16327.47,0.1,44084.17,33217.4,10866.77
+ORD-01051,2025-03-08,Smart Watch,Electronics,North,Retail Store,Kavin,8,7705.4,0.0,61643.2,29908.45,31734.75
+ORD-01052,2025-01-15,Running Shoes,Clothing,North,Retail Store,Nila,2,1020.71,0.1,1837.28,1343.99,493.29
+ORD-01053,2025-04-15,Backpack,Clothing,North,Distributor,Meera,2,2121.33,0.1,3818.39,2175.79,1642.6
+ORD-01054,2025-02-18,Bluetooth Speaker,Electronics,South,Retail Store,Nila,7,8831.31,0.1,55637.25,39289.39,16347.86
+ORD-01055,2025-07-10,Table Lamp,Furniture,North,Retail Store,Meera,7,5284.74,0.05,35143.52,23931.44,11212.08
+ORD-01056,2025-09-05,USB-C Hub,Electronics,Central,Online,Nila,2,1151.02,0.0,2302.04,1660.69,641.35
+ORD-01057,2025-06-13,Study Desk,Furniture,Central,Online,Nila,2,11766.79,0.15,20003.54,13588.39,6415.15
+ORD-01058,2025-06-18,Bookshelf,Furniture,East,Distributor,Aarav,5,14941.83,0.05,70973.69,41719.92,29253.77
+ORD-01059,2025-03-23,Table Lamp,Furniture,East,Distributor,Meera,4,8443.12,0.2,27017.98,17618.13,9399.85
+ORD-01060,2025-08-10,Mixer Grinder,Home & Kitchen,West,Online,Nila,4,1673.66,0.05,6359.91,3355.69,3004.22
+ORD-01061,2025-03-22,Running Shoes,Clothing,Central,Distributor,Kavin,3,798.27,0.15,2035.59,1831.38,204.21
+ORD-01062,2025-08-05,Wireless Headphones,Electronics,Central,Online,Kavin,2,2389.46,0.1,4301.03,3669.59,631.44
+ORD-01063,2025-11-29,Study Desk,Furniture,Central,Retail Store,Meera,5,9543.54,0.0,47717.7,35145.68,12572.02
+ORD-01064,2025-08-15,Wireless Headphones,Electronics,Central,Distributor,Diya,7,7905.54,0.15,47037.96,35656.7,11381.26
+ORD-01065,2025-09-20,Cookware Set,Home & Kitchen,West,Online,Diya,8,3362.05,0.15,22861.94,15051.3,7810.64
+ORD-01066,2025-07-06,Bookshelf,Furniture,Central,Online,Ishaan,2,6839.7,0.1,12311.46,8437.46,3874.0
+ORD-01067,2025-08-11,Cotton Shirt,Clothing,Central,Retail Store,Aarav,5,2917.12,0.0,14585.6,7787.94,6797.66
+ORD-01068,2025-10-18,Mixer Grinder,Home & Kitchen,South,Retail Store,Ishaan,8,3283.81,0.1,23643.43,13375.01,10268.42
+ORD-01069,2025-09-03,Water Bottle,Home & Kitchen,Central,Online,Nila,5,5424.25,0.15,23053.06,16927.6,6125.46
+ORD-01070,2025-09-25,Table Lamp,Furniture,North,Online,Nila,1,14243.5,0.1,12819.15,10590.1,2229.05
+ORD-01071,2025-01-03,Table Lamp,Furniture,North,Retail Store,Kavin,3,4245.65,0.1,11463.25,8580.46,2882.79
+ORD-01072,2025-03-13,Table Lamp,Furniture,East,Retail Store,Meera,4,11526.62,0.1,41495.83,22374.14,19121.69
+ORD-01073,2025-01-02,Wireless Headphones,Electronics,North,Online,Nila,6,2697.98,0.1,14569.09,11543.61,3025.48
+ORD-01074,2025-06-25,Bluetooth Speaker,Electronics,West,Retail Store,Ishaan,3,11827.55,0.05,33708.52,24710.83,8997.69
+ORD-01075,2025-08-18,Backpack,Clothing,North,Retail Store,Aarav,5,2469.27,0.15,10494.4,7499.61,2994.79
+ORD-01076,2025-01-16,Smart Watch,Electronics,West,Online,Nila,8,2803.38,0.05,21305.69,17020.8,4284.89
+ORD-01077,2025-08-10,Cotton Shirt,Clothing,South,Online,Kavin,4,1535.29,0.05,5834.1,4422.97,1411.13
+ORD-01078,2025-03-23,Wireless Headphones,Electronics,East,Online,Ishaan,2,7358.52,0.05,13981.19,10349.65,3631.54
+ORD-01079,2025-11-07,Denim Jeans,Clothing,South,Distributor,Diya,5,3949.77,0.0,19748.85,9658.52,10090.33
+ORD-01080,2025-01-03,Storage Box,Home & Kitchen,East,Retail Store,Nila,8,1395.14,0.0,11161.12,8505.23,2655.89
+ORD-01081,2025-01-21,Wireless Headphones,Electronics,East,Retail Store,Nila,1,1487.15,0.0,1487.15,816.03,671.12
+ORD-01082,2025-08-30,Denim Jeans,Clothing,South,Distributor,Ishaan,6,600.89,0.1,3244.81,2017.19,1227.62
+ORD-01083,2025-12-23,USB-C Hub,Electronics,North,Distributor,Ishaan,2,5616.43,0.05,10671.22,7451.42,3219.8
+ORD-01084,2025-01-17,USB-C Hub,Electronics,South,Distributor,Kavin,2,8465.62,0.1,15238.12,8746.6,6491.52
+ORD-01085,2025-04-02,Backpack,Clothing,South,Retail Store,Meera,2,4104.45,0.0,8208.9,5908.65,2300.25
+ORD-01086,2025-03-27,Study Desk,Furniture,West,Online,Ishaan,2,16252.41,0.1,29254.34,22182.56,7071.78
+ORD-01087,2025-07-14,Denim Jeans,Clothing,South,Distributor,Nila,7,1423.97,0.0,9967.79,6862.85,3104.94
+ORD-01088,2025-07-18,Smart Watch,Electronics,Central,Online,Kavin,6,3728.08,0.05,21250.06,12987.46,8262.6
+ORD-01089,2025-12-11,Mixer Grinder,Home & Kitchen,West,Distributor,Aarav,8,3506.29,0.15,23842.77,16639.91,7202.86
+ORD-01090,2025-09-21,Smart Watch,Electronics,Central,Distributor,Aarav,6,5995.08,0.1,32373.43,17511.48,14861.95
+ORD-01091,2025-12-05,Wireless Headphones,Electronics,East,Distributor,Nila,6,6142.58,0.0,36855.48,26640.66,10214.82
+ORD-01092,2025-04-07,Running Shoes,Clothing,West,Online,Aarav,3,4350.08,0.1,11745.22,9407.16,2338.06
+ORD-01093,2025-03-31,Running Shoes,Clothing,West,Distributor,Ishaan,2,1065.0,0.15,1810.5,1594.93,215.57
+ORD-01094,2025-02-21,Denim Jeans,Clothing,West,Online,Nila,5,819.95,0.1,3689.78,2431.42,1258.36
+ORD-01095,2025-02-07,Cookware Set,Home & Kitchen,East,Online,Diya,8,6254.8,0.15,42532.64,30959.85,11572.79
+ORD-01096,2025-01-14,Water Bottle,Home & Kitchen,South,Retail Store,Nila,6,6172.96,0.1,33333.98,23243.57,10090.41
+ORD-01097,2025-05-04,Wireless Headphones,Electronics,Central,Retail Store,Ishaan,8,8518.98,0.15,57929.06,45039.33,12889.73
+ORD-01098,2025-01-08,Cookware Set,Home & Kitchen,Central,Distributor,Meera,7,3069.28,0.0,21484.96,13738.38,7746.58
+ORD-01099,2025-01-26,Smart Watch,Electronics,North,Retail Store,Nila,3,2362.89,0.2,5670.94,3955.3,1715.64
+ORD-01100,2025-07-19,Running Shoes,Clothing,East,Online,Nila,5,3777.49,0.1,16998.7,12142.97,4855.73
+ORD-01101,2025-03-08,USB-C Hub,Electronics,Central,Online,Nila,6,11647.94,0.1,62898.88,40650.0,22248.88
+ORD-01102,2025-08-12,Cookware Set,Home & Kitchen,West,Distributor,Kavin,7,3479.72,0.05,23140.14,12688.18,10451.96
+ORD-01103,2025-07-30,Water Bottle,Home & Kitchen,Central,Online,Nila,6,377.64,0.15,1925.96,1423.14,502.82
+ORD-01104,2025-03-26,Smart Watch,Electronics,Central,Retail Store,Nila,6,6743.59,0.05,38438.46,26132.72,12305.74
+ORD-01105,2025-06-24,Table Lamp,Furniture,West,Distributor,Diya,1,11464.01,0.05,10890.81,6774.39,4116.42
+ORD-01106,2025-09-02,Office Chair,Furniture,Central,Retail Store,Aarav,2,6530.53,0.0,13061.06,9936.5,3124.56
+ORD-01107,2025-01-18,Denim Jeans,Clothing,South,Retail Store,Ishaan,1,1749.78,0.05,1662.29,1059.23,603.06
+ORD-01108,2025-10-03,USB-C Hub,Electronics,Central,Distributor,Kavin,1,4464.2,0.05,4240.99,2447.99,1793.0
+ORD-01109,2025-03-13,Running Shoes,Clothing,North,Retail Store,Meera,6,4494.43,0.1,24269.92,19958.92,4311.0
+ORD-01110,2025-09-02,Bluetooth Speaker,Electronics,West,Distributor,Ishaan,8,4996.02,0.1,35971.34,21063.87,14907.47
+ORD-01111,2025-09-22,USB-C Hub,Electronics,West,Online,Ishaan,8,7661.33,0.05,58226.11,37301.07,20925.04
+ORD-01112,2025-02-04,Study Desk,Furniture,North,Distributor,Kavin,6,12153.28,0.05,69273.7,44691.63,24582.07
+ORD-01113,2025-08-21,Backpack,Clothing,West,Distributor,Kavin,3,1623.88,0.0,4871.64,2462.13,2409.51
+ORD-01114,2025-12-10,Wireless Headphones,Electronics,North,Online,Diya,5,11718.72,0.15,49804.56,36545.43,13259.13
+ORD-01115,2025-10-09,Smart Watch,Electronics,West,Retail Store,Kavin,3,1087.53,0.0,3262.59,1672.94,1589.65
+ORD-01116,2025-08-26,Wireless Headphones,Electronics,South,Online,Diya,3,9210.2,0.15,23486.01,14794.69,8691.32
+ORD-01117,2025-10-06,Cotton Shirt,Clothing,South,Retail Store,Kavin,3,2771.28,0.15,7066.76,5805.79,1260.97
+ORD-01118,2025-08-31,Cotton Shirt,Clothing,Central,Distributor,Meera,8,2433.78,0.1,17523.22,14724.3,2798.92
+ORD-01119,2025-03-12,Wireless Headphones,Electronics,West,Retail Store,Ishaan,4,10483.5,0.05,39837.3,22904.24,16933.06
+ORD-01120,2025-01-04,Smart Watch,Electronics,West,Online,Aarav,7,7432.24,0.0,52025.68,27556.53,24469.15
+ORD-01121,2025-11-20,Bluetooth Speaker,Electronics,West,Distributor,Aarav,7,2797.97,0.1,17627.21,14171.84,3455.37
+ORD-01122,2025-04-02,Running Shoes,Clothing,South,Distributor,Kavin,6,684.55,0.05,3901.93,2616.37,1285.56
+ORD-01123,2025-07-11,Denim Jeans,Clothing,North,Retail Store,Kavin,7,1342.79,0.1,8459.58,6412.65,2046.93
+ORD-01124,2025-04-01,Mixer Grinder,Home & Kitchen,North,Retail Store,Aarav,5,2992.86,0.1,13467.87,10504.3,2963.57
+ORD-01125,2025-02-11,USB-C Hub,Electronics,East,Distributor,Meera,5,8024.92,0.05,38118.37,22271.66,15846.71
+ORD-01126,2025-07-29,Denim Jeans,Clothing,South,Online,Diya,3,512.12,0.05,1459.54,962.21,497.33
+ORD-01127,2025-09-19,Cookware Set,Home & Kitchen,East,Retail Store,Diya,4,3757.61,0.1,13527.4,7438.57,6088.83
+ORD-01128,2025-04-28,Smart Watch,Electronics,Central,Distributor,Diya,2,3082.23,0.0,6164.46,3712.45,2452.01
+ORD-01129,2025-10-03,Cotton Shirt,Clothing,East,Online,Diya,4,1495.79,0.15,5085.69,3651.1,1434.59
+ORD-01130,2025-04-18,Table Lamp,Furniture,North,Online,Meera,7,9421.96,0.15,56060.66,46194.7,9865.96
+ORD-01131,2025-03-28,Cookware Set,Home & Kitchen,Central,Online,Diya,5,1873.46,0.15,7962.2,4526.7,3435.5
+ORD-01132,2025-12-21,Denim Jeans,Clothing,East,Distributor,Diya,8,1233.78,0.0,9870.24,6788.13,3082.11
+ORD-01133,2025-08-24,Study Desk,Furniture,East,Distributor,Nila,8,3709.75,0.0,29678.0,21635.07,8042.93
+ORD-01134,2025-12-03,Cookware Set,Home & Kitchen,East,Distributor,Diya,6,1778.15,0.05,10135.46,6746.0,3389.46
+ORD-01135,2025-06-23,Bluetooth Speaker,Electronics,South,Online,Nila,1,2991.95,0.0,2991.95,1817.93,1174.02
+ORD-01136,2025-02-03,Office Chair,Furniture,North,Distributor,Aarav,7,8970.44,0.15,53374.12,33915.94,19458.18
+ORD-01137,2025-11-15,Table Lamp,Furniture,Central,Retail Store,Kavin,5,11742.54,0.15,49905.8,39305.51,10600.29
+ORD-01138,2025-03-21,Office Chair,Furniture,North,Online,Diya,7,2253.22,0.0,15772.54,10395.78,5376.76
+ORD-01139,2025-04-30,Bluetooth Speaker,Electronics,East,Retail Store,Diya,4,6775.11,0.1,24390.4,14376.37,10014.03
+ORD-01140,2025-10-06,Study Desk,Furniture,West,Retail Store,Nila,7,15834.37,0.1,99756.53,58145.81,41610.72
+ORD-01141,2025-12-16,Backpack,Clothing,North,Online,Diya,7,2048.03,0.05,13619.4,9087.06,4532.34
+ORD-01142,2025-01-16,Wireless Headphones,Electronics,Central,Retail Store,Nila,1,7020.33,0.05,6669.31,5087.19,1582.12
+ORD-01143,2025-12-27,Bluetooth Speaker,Electronics,West,Distributor,Nila,5,2148.85,0.0,10744.25,5396.24,5348.01
+ORD-01144,2025-08-08,Wireless Headphones,Electronics,West,Distributor,Nila,4,10294.41,0.0,41177.64,29094.87,12082.77
+ORD-01145,2025-05-01,Smart Watch,Electronics,South,Retail Store,Meera,5,1366.67,0.0,6833.35,4694.83,2138.52
+ORD-01146,2025-05-05,Storage Box,Home & Kitchen,South,Distributor,Aarav,7,1643.52,0.0,11504.64,8622.09,2882.55
+ORD-01147,2025-02-06,Study Desk,Furniture,West,Online,Kavin,7,15878.08,0.05,105589.23,80555.3,25033.93
+ORD-01148,2025-04-26,Study Desk,Furniture,North,Distributor,Nila,7,2105.83,0.15,12529.69,10605.24,1924.45
+ORD-01149,2025-07-22,Running Shoes,Clothing,North,Online,Kavin,4,2480.86,0.15,8434.92,5457.48,2977.44
+ORD-01150,2025-11-22,Wireless Headphones,Electronics,North,Retail Store,Ishaan,7,2706.76,0.2,15157.86,12126.54,3031.32
+ORD-01151,2025-10-08,Bookshelf,Furniture,East,Retail Store,Diya,8,16078.53,0.0,128628.24,94920.47,33707.77
+ORD-01152,2025-10-29,Water Bottle,Home & Kitchen,East,Retail Store,Meera,8,6412.88,0.05,48737.89,28167.43,20570.46
+ORD-01153,2025-02-04,Smart Watch,Electronics,Central,Retail Store,Meera,8,975.7,0.1,7025.04,5551.99,1473.05
+ORD-01154,2025-07-11,Bluetooth Speaker,Electronics,North,Retail Store,Kavin,2,8945.63,0.0,17891.26,12827.17,5064.09
+ORD-01155,2025-11-30,USB-C Hub,Electronics,East,Online,Meera,3,10285.48,0.0,30856.44,17369.75,13486.69
+ORD-01156,2025-05-21,Mixer Grinder,Home & Kitchen,East,Distributor,Meera,4,1525.51,0.2,4881.63,4246.38,635.25
+ORD-01157,2025-04-19,Backpack,Clothing,East,Distributor,Meera,1,2114.27,0.1,1902.84,1295.26,607.58
+ORD-01158,2025-03-22,Storage Box,Home & Kitchen,South,Retail Store,Meera,6,2338.49,0.0,14030.94,9531.43,4499.51
+ORD-01159,2025-04-07,Denim Jeans,Clothing,South,Distributor,Diya,8,4383.28,0.0,35066.24,18016.88,17049.36
+ORD-01160,2025-10-14,Smart Watch,Electronics,Central,Distributor,Aarav,3,8312.1,0.05,23689.49,17309.45,6380.04
+ORD-01161,2025-02-28,USB-C Hub,Electronics,South,Retail Store,Aarav,8,11928.21,0.05,90654.4,48433.36,42221.04
+ORD-01162,2025-08-29,Office Chair,Furniture,South,Retail Store,Diya,2,15606.15,0.0,31212.3,17666.41,13545.89
+ORD-01163,2025-11-23,Table Lamp,Furniture,East,Retail Store,Kavin,6,15013.91,0.2,72066.77,51892.06,20174.71
+ORD-01164,2025-08-07,Bookshelf,Furniture,South,Online,Nila,2,9381.87,0.1,16887.37,14140.59,2746.78
+ORD-01165,2025-05-18,Bluetooth Speaker,Electronics,East,Retail Store,Nila,1,7618.59,0.0,7618.59,4431.57,3187.02
+ORD-01166,2025-07-30,Study Desk,Furniture,East,Retail Store,Nila,8,4780.44,0.1,34419.17,20028.49,14390.68
+ORD-01167,2025-11-21,Table Lamp,Furniture,South,Retail Store,Kavin,1,13316.3,0.15,11318.85,8214.67,3104.18
+ORD-01168,2025-06-23,Denim Jeans,Clothing,East,Distributor,Ishaan,1,1205.99,0.15,1025.09,762.32,262.77
+ORD-01169,2025-12-09,Study Desk,Furniture,Central,Retail Store,Meera,1,15381.97,0.0,15381.97,10133.87,5248.1
+ORD-01170,2025-09-04,Cotton Shirt,Clothing,North,Online,Kavin,2,3853.16,0.05,7321.0,5594.21,1726.79
+ORD-01171,2025-12-31,Denim Jeans,Clothing,South,Distributor,Meera,7,2092.54,0.0,14647.78,9063.81,5583.97
+ORD-01172,2025-02-01,Bluetooth Speaker,Electronics,North,Retail Store,Nila,8,4735.19,0.1,34093.37,24744.86,9348.51
+ORD-01173,2025-01-19,Cotton Shirt,Clothing,East,Online,Diya,5,518.84,0.1,2334.78,1790.13,544.65
+ORD-01174,2025-07-02,Table Lamp,Furniture,Central,Online,Kavin,3,15252.44,0.15,38893.72,26923.29,11970.43
+ORD-01175,2025-01-25,Bookshelf,Furniture,Central,Retail Store,Kavin,7,8140.82,0.0,56985.74,32652.82,24332.92
+ORD-01176,2025-01-03,USB-C Hub,Electronics,West,Online,Meera,6,7153.61,0.0,42921.66,24462.34,18459.32
+ORD-01177,2025-09-23,Study Desk,Furniture,North,Retail Store,Diya,4,16914.3,0.1,60891.48,32716.25,28175.23
+ORD-01178,2025-09-26,Study Desk,Furniture,South,Online,Nila,4,5003.48,0.0,20013.92,11778.17,8235.75
+ORD-01179,2025-10-07,Office Chair,Furniture,East,Online,Diya,8,11930.74,0.0,95445.92,67944.2,27501.72
+ORD-01180,2025-06-15,Running Shoes,Clothing,West,Retail Store,Diya,8,3395.31,0.0,27162.48,14395.2,12767.28
+ORD-01181,2025-06-29,Table Lamp,Furniture,West,Distributor,Nila,7,12526.06,0.05,83298.3,47291.08,36007.22
+ORD-01182,2025-07-16,Table Lamp,Furniture,Central,Distributor,Ishaan,8,9368.09,0.0,74944.72,37032.2,37912.52
+ORD-01183,2025-01-24,Table Lamp,Furniture,West,Retail Store,Aarav,2,12885.09,0.0,25770.18,14276.01,11494.17
+ORD-01184,2025-01-17,Wireless Headphones,Electronics,East,Distributor,Aarav,8,5741.56,0.15,39042.61,30797.25,8245.36
+ORD-01185,2025-08-09,Storage Box,Home & Kitchen,West,Retail Store,Aarav,8,5057.63,0.05,38437.99,21557.94,16880.05
+ORD-01186,2025-11-08,Wireless Headphones,Electronics,South,Distributor,Meera,2,10795.06,0.05,20510.61,14360.15,6150.46
+ORD-01187,2025-06-16,Storage Box,Home & Kitchen,Central,Distributor,Diya,1,2446.7,0.1,2202.03,1300.54,901.49
+ORD-01188,2025-12-09,Cotton Shirt,Clothing,West,Distributor,Meera,5,1882.87,0.0,9414.35,4656.05,4758.3
+ORD-01189,2025-06-18,Cookware Set,Home & Kitchen,East,Online,Aarav,4,6360.47,0.0,25441.88,18286.9,7154.98
+ORD-01190,2025-04-05,Smart Watch,Electronics,East,Distributor,Nila,3,9739.5,0.0,29218.5,17384.01,11834.49
+ORD-01191,2025-07-06,Office Chair,Furniture,East,Online,Meera,3,5878.91,0.15,14991.22,10608.88,4382.34
+ORD-01192,2025-04-29,Storage Box,Home & Kitchen,Central,Retail Store,Ishaan,3,5217.55,0.1,14087.39,12130.5,1956.89
+ORD-01193,2025-08-27,Running Shoes,Clothing,West,Online,Nila,8,1766.02,0.1,12715.34,9817.3,2898.04
+ORD-01194,2025-05-30,Backpack,Clothing,North,Distributor,Kavin,5,3001.33,0.2,12005.32,8820.32,3185.0
+ORD-01195,2025-03-19,Bookshelf,Furniture,South,Retail Store,Ishaan,3,4307.53,0.05,12276.46,8231.69,4044.77
+ORD-01196,2025-10-03,Table Lamp,Furniture,North,Retail Store,Diya,3,15395.72,0.0,46187.16,32782.47,13404.69
+ORD-01197,2025-01-17,Smart Watch,Electronics,West,Online,Diya,1,3554.46,0.0,3554.46,2258.8,1295.66
+ORD-01198,2025-10-24,USB-C Hub,Electronics,Central,Retail Store,Nila,6,4399.01,0.05,25074.36,14650.69,10423.67
+ORD-01199,2025-09-02,Bluetooth Speaker,Electronics,East,Distributor,Kavin,5,2995.14,0.0,14975.7,11402.71,3572.99
+ORD-01200,2025-10-22,USB-C Hub,Electronics,Central,Retail Store,Meera,5,4857.46,0.05,23072.93,17627.59,5445.34
